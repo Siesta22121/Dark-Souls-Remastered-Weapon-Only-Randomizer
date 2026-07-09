@@ -109,7 +109,10 @@ class MainGUI:
         self.copy_button = tk.Label(self.root, text="Copy", fg="blue", cursor="hand2")
         self.copy_button.grid(row=0, column=3, padx=0, sticky='W')
         self.copy_button.bind("<Button-1>", lambda _: self.copy_seed())
-        tk.Label(self.root, text="v" + VERSION_NUM).grid(row=0, column=4, sticky='E', padx=2)
+        self.paste_button = tk.Label(self.root, text="Paste", fg="blue", cursor="hand2")
+        self.paste_button.grid(row=0, column=4, padx=0, sticky='W')
+        self.paste_button.bind("<Button-1>", lambda _: self.paste_seed())
+        tk.Label(self.root, text="v" + VERSION_NUM).grid(row=0, column=5, sticky='E', padx=2)
         
         tk.Label(self.root, text="Dark Souls Game Version:").grid(row=1, column=0, columnspan=2, sticky='W', padx=2, ipady=1)
         self.game_version = tk.StringVar()
@@ -252,6 +255,13 @@ class MainGUI:
         self.msg_area.config(state="disabled")
         self.msg_area.lift()
         self.back_button.lift()
+
+    def paste_seed(self):
+        try:
+            clip = self.root.clipboard_get()
+        except:
+            return
+        self.seed_string.set(clip)
         
     def get_current_desc_state(self):
         desc_specifiers = {
