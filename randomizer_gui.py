@@ -7,7 +7,6 @@ import sys
 import os
 import datetime
 import shutil
-import webbrowser
 import requests
 from packaging.version import Version as LooseVersion
 
@@ -95,7 +94,7 @@ class MainGUI:
         self.has_hovered_desc = False
         self.root = tk.Tk()
         self.style = ttk.Style()
-        self.root.title("Dark Souls Item Randomizer v" + VERSION_NUM + " (Weapons/Armor Only)")
+        self.root.title("Dark Souls Weapon-Only Randomizer v" + VERSION_NUM)
         self.root.resizable(False, False)
         img = tk.PhotoImage(file=resource_path('favicon.gif'))
         self.root.call('wm', 'iconphoto', self.root._w, img)
@@ -107,10 +106,10 @@ class MainGUI:
         self.seed_entry = tk.Entry(self.root, font="TkFixedFont", textvariable=self.seed_string, width=70)
         self.entry_state = self.add_placeholder_to(self.seed_entry, 'Type a seed (or leave blank for a random seed)')
         self.seed_entry.grid(row=0, column=1, columnspan=2, ipady=2, ipadx=1, padx=2, sticky='EW')
-        tk.Label(self.root, text="Made by HotPocketRemix      ").grid(row=0, column=3, columnspan=2, sticky='E', padx=2)
-        self.sellout_button = tk.Button(self.root, text="$", bg="pale goldenrod",
-         padx=2, pady=2, command=self.lift_sellout_area)
-        self.sellout_button.grid(row=0, column=4, padx=2, sticky='E')
+        self.copy_button = tk.Label(self.root, text="Copy", fg="blue", cursor="hand2")
+        self.copy_button.grid(row=0, column=3, padx=0, sticky='W')
+        self.copy_button.bind("<Button-1>", lambda _: self.copy_seed())
+        tk.Label(self.root, text="v" + VERSION_NUM).grid(row=0, column=4, sticky='E', padx=2)
         
         tk.Label(self.root, text="Dark Souls Game Version:").grid(row=1, column=0, columnspan=2, sticky='W', padx=2, ipady=1)
         self.game_version = tk.StringVar()
@@ -244,30 +243,15 @@ class MainGUI:
         self.msg_continue_button.lift()
         self.msg_quit_button.lift()
         
-    def lift_sellout_area(self):
-        self.msg_continue_button.lower()
+    def copy_seed(self):
+        self.root.clipboard_clear()
+        self.root.clipboard_append(self.seed_string.get())
         self.msg_area.config(state="normal")
         self.msg_area.delete(1.0, "end")
-        self.msg_area.insert("end", "\n\n")
-        self.msg_area.insert("end", "If you are interested in supporting the author, please consider donating at\n\n               ")
-        self.msg_area.insert("end", r"https://twitch.streamlabs.com/hotpocketremix/", "hyperlink")
-        self.msg_area.insert("end", "\n\n       Donations are not required, but are much appreciated. \`[T]/")
-        self.msg_area.tag_config("hyperlink", foreground="blue", underline=1)
-        self.msg_area.tag_bind("hyperlink", "<Enter>", lambda _: self.hyperlink_enter())
-        self.msg_area.tag_bind("hyperlink", "<Leave>", lambda _: self.hyperlink_leave())
-        self.msg_area.tag_bind("hyperlink", "<Button-1>", lambda _: self.hyperlink_click())
+        self.msg_area.insert("end", "\n\nSeed copied to clipboard:\n\n   " + self.seed_string.get() + "\n\n")
         self.msg_area.config(state="disabled")
         self.msg_area.lift()
         self.back_button.lift()
-        
-    def hyperlink_enter(self):
-        self.msg_area.config(cursor="hand2")
-    
-    def hyperlink_leave(self):
-        self.msg_area.config(cursor="")
-        
-    def hyperlink_click(self):
-        webbrowser.open_new_tab(r"https://twitch.streamlabs.com/hotpocketremix/")
         
     def get_current_desc_state(self):
         desc_specifiers = {
