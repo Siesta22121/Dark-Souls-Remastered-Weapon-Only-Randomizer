@@ -1,0 +1,1836 @@
+(1010) -- Seigmeyer of Catarina gift in Anor Londo
+    (50000010) Tiny Being's Ring (100.00%)
+(1040) -- Seigmeyer of Catarina gift in Blighttown
+    (51020020) Caduceus Round Shield (100.00%)
+    (51020020) Demon's Greataxe (100.00%)
+(1050) -- Seigmeyer of Catarina gift in Lost Izalith if questline failed (and drop #1)
+    (50000070) Speckled Stoneplate Ring (100.00%)
+(1060) -- Seigmeyer of Catarina gift in Firelink Shrine
+    (50000060) Miracle: Emit Force (100.00%)
+(1090) -- Gift from Gwynevere in Anor Londo
+    (50000090) Lordvessel (100.00%)
+(1100) -- Ingward gift in New Londo Ruins (and drop)
+    (51812000) Key to the Seal (100.00%)
+(1110) -- Laurentius gift in Firelink Shrine (if player is not a Pyromancer)
+    (50000110) Pyromancy Flame (100.00%)
+(1120) -- Covenant reward for joining the Warriors of Sunlight (may not be given if player has Miracle: Lightning Spear)
+    (50000120) Miracle: Lightning Spear (100.00%)
+(1140) -- Petrus of Thorolund gift in Firelink Shrine
+    (50000140) Copper Coin (100.00%)
+(1150) -- Lautrec of Carim gift in Firelink Shrine if freed in Undead Parish
+    (50000150) Sunlight Medal (100.00%)
+(1160) -- Covenant reward for joining the Forest Hunters (may not be given if player has Cat Covenant Ring)
+    (50000160) Cat Covenant Ring (100.00%)
+(1190) -- Patches gift in Catacombs if first spoken to after attempting to cross the trapped bridge
+    (50000190) Soul of a Lost Undead (100.00%)
+(1200) -- Patches gift in Catacombs if first spoken to before attempting to cross the trapped bridge, returning and responding 'Yes'
+    (50000200) Humanity (100.00%)
+(1210) -- Rhea of Thorolund gift in Tomb of the Giants after defeating Vince and Nico
+    (50000210) Replenishment (100.00%)
+(1220) -- Covenant reward for joining the Gravelord Servants (may not be given if player has Gravelord Sword)
+    (51000190) Heavy Crossbow (100.00%)
+(1240) -- Patches gift in Tomb of the Giants if you respond 'No' to his question after he pushes you into the pit
+    (50000240) Twin Humanities (100.00%)
+(1250) -- Seiglinde of Catarina gift in Ash Lake after completing her questline
+    (50000250) Titanite Slab (100.00%)
+(1260) -- Covenant reward for joining the Path of the Dragon (may not be given if player has Dragon Eye)
+    (50000260) Dragon Head Stone (100.00%)
+    (50000265) Dragon Eye (100.00%)
+(1280) -- Eingyi gift while infected with the Egg Parasite
+    (51812010) Egg Vermifuge (100.00%)
+(1290) -- Eignyi gift after infected with the Egg Parasite, if INT is 11 or more
+    (50000290) Pyromancy Flame (100.00%)
+(1300) -- Quelana of Izalith gift after defeating Bed of Chaos (and drop)
+    (50000300) Pyromancy: Fire Tempest (100.00%)
+(1310) -- Covenant reward for joining the Chaos Servants (may not be given if player has Pyromancy: Great Chaos Fireball)
+    (50000310) Pyromancy: Great Chaos Fireball (100.00%)
+(1350) -- Covenant reward for joining the Princess's Guard (may not be given if player has Ring of the Sun Princess)
+    (50000350) Ring of the Sun Princess (100.00%)
+(1360) -- Covenant reward for joining the Blades of the Darkmoon (may not be given if player has Blue Eye Orb)
+    (50000360) Blue Eye Orb (100.00%)
+    (50000365) Darkmoon Blade Covenant Ring (100.00%)
+(1380) -- Covenant reward for joining the Darkwraiths (may not be given if player has Dark Hand)
+    (50008000) Black Bow of Pharis (100.00%)
+(1500) -- Lord's Blade Ciaran gift in exchange for Soul of Artorias (and drop #1)
+    (51812020) Black Knight Shield (100.00%)
+(1510) -- Hawkeye Gough gift after defeating Kalameet (and drop #1)
+    (51501000) Lightning Spear (100.00%)
+(1520) -- Elizabeth gift after defeating Manus (and drop)
+    (50000520) Elizabeth's Mushroom x3 (100.00%)
+(2031) -- Anastasia's Corpse
+    (50001050) Dingy Hood (100.00%)
+    (50001050) Dingy Robe (100.00%)
+    (50001050) Dingy Gloves (100.00%)
+    (50001050) Blood-Stained Skirt (100.00%)
+(2200) -- Reward for entering the Battle of Stoicism (not given if player has Purple Coward's Crystal)
+    (51100990) Priscilla's Dagger (100.00%)
+(2500) -- Gaping Dragon Boss Drop
+    (50001500) Blighttown Key (100.00%)
+(2510) -- Capra Demon Boss Drop
+    (50001510) Key to Depths (100.00%)
+(2520) -- Crossbreed Priscilla Boss Drop
+    (50001520) Soul of Priscilla (100.00%)
+(2530) -- Moonlight Butterfly Boss Drop
+    (50001530) Soul of the Moonlight Butterfly (100.00%)
+(2540) -- Great Grey Wolf Sif Boss Drop
+    (50001540) Covenant of Artorias (100.00%)
+(2550) -- Pinwheel Boss Drop #1
+    (50001550) Rite of Kindling (100.00%)
+(2560) -- Gravelord Nito Boss Drop
+    (50001560) Lord Soul (100.00%)
+(2570) -- Chaos Witch Quelaag Boss Drop
+    (50001570) Soul of Quelaag (100.00%)
+(2580) -- Bed of Chaos Boss Drop
+    (50001580) Lord Soul (100.00%)
+(2590) -- Iron Golem Boss Drop
+    (50001590) Core of an Iron Golem (100.00%)
+(2600) -- Dark Sun Gwyndolin Boss Drop
+    (50001600) Soul of Gwyndolin (100.00%)
+(2610) -- Dragonslayer Ornstein and Executioner Smough shared Boss Drop
+    (51010380) Target Shield (100.00%)
+(2611) -- Dragonslayer Ornstein Boss Drop (only if killed last)
+    (50001610) Soul of Ornstein (100.00%)
+(2621) -- Executioner Smough Boss Drop (only if killed last)
+    (50001620) Soul of Smough (100.00%)
+(2630) -- Four Kings Boss Drop #1
+    (50001630) Bequeathed Lord Soul Shard (100.00%)
+(2640) -- Seath the Scaleless Boss Drop
+    (50001640) Bequeathed Lord Soul Shard (100.00%)
+(2650) -- Gwyn, Lord of Cinder Boss Drop
+    (50001650) Soul of Gwyn, Lord of Cinder (100.00%)
+(2661) -- Asylum Demon Boss Drop (only if killed on initial encounter)
+    (50001661) Bastard Sword (100.00%)
+(2670) -- Centipede Demon Boss Drop (and tail/arm-cut)
+    (50001670) Orange Charred Ring (100.00%)
+(2680) -- Sanctuary Guardian Boss Drop
+    (50001680) Guardian Soul (100.00%)
+(2690) -- Knight Artorias Boss Drop
+    (50001690) Soul of Artorias (100.00%)
+(2700) -- Manus, Father of the Abyss Boss Drop #1
+    (50001700) Soul of Manus (100.00%)
+(2710) -- Kalameet Boss Drop
+    (50001710) Calamity Ring (100.00%)
+(3000) -- Snuggly the Crow trade for Cracked Red Eye Orb
+    (51810800) Purging Stone x2 (100.00%)
+(3010) -- Snuggly the Crow trade for Bloodred Moss Clump
+    (51810810) Twinkling Titanite (100.00%)
+(3020) -- Snuggly the Crow trade for Purple Moss Clump
+    (51810820) Twinkling Titanite (100.00%)
+(3030) -- Snuggly the Crow trade for Blooming Purple Moss Clump
+    (51810830) Twinkling Titanite x2 (100.00%)
+(3040) -- Snuggly the Crow trade for Egg Vermifuge
+    (51810840) Dragon Scale (100.00%)
+(3050) -- Snuggly the Crow trade for Dung Pie
+    (51810850) Demon Titanite (100.00%)
+(3060) -- Snuggly the Crow trade for Humanity
+    (51810860) Ring of Sacrifice (100.00%)
+(3070) -- Snuggly the Crow trade for Prism Stone
+    (51810870) Demon Titanite (100.00%)
+(3080) -- Snuggly the Crow trade for Sunlight Medal
+    (51810880) White Titanite Chunk (100.00%)
+(3090) -- Snuggly the Crow trade for Pendant
+    (51810890) Souvenir of Reprisal (100.00%)
+(3100) -- Snuggly the Crow trade for Rubbish
+    (51810900) Titanite Chunk (100.00%)
+(3120) -- Snuggly the Crow trade for Twin Humanities
+    (51810920) Rare Ring of Sacrifice (100.00%)
+(3130) -- Snuggly the Crow trade for Pyromancy Flame +0
+    (51810930) Red Titanite Chunk (100.00%)
+(3140) -- Snuggly the Crow trade for ascended Pyromancy Flame +0
+    (51810940) Red Titanite Slab (100.00%)
+(3150) -- Snuggly the Crow trade for Skull Lantern
+    (51810950) Ring of Fog (100.00%)
+(3160) -- Snuggly the Crow trade for Sunlight Maggot
+    (51810960) Old Witch's Ring (100.00%)
+(3170) -- Snuggly the Crow trade for Xanthous Crown
+    (51810970) Ring of Favor and Protection (100.00%)
+(3180) -- Snuggly the Crow trade for Sack
+    (51810980) Club (100.00%)
+(3190) -- Snuggly the Crow trade for Ring of the Sun Princess
+    (51810990) Divine Blessing x2 (100.00%)
+(3200) -- Snuggly the Crow trade for Soul of Manus
+    (51811000) Pursuers (100.00%)
+(6001) -- Solaire of Astora drop
+    (50006000) Armor of the Sun (100.00%)
+    (50006000) Crystal Shield (100.00%)
+(6010) -- Lady of the Darkmoon drop
+    (50006010) Fire Keeper Soul (100.00%)
+(6040) -- Griggs of Vinheim drop
+    (50006040) Sorcery: Hush (100.00%)
+    (50006040) Slumbering Dragoncrest Ring (100.00%)
+    (50006040) Humanity (100.00%)
+(6070) -- Rhea of Thorolund drop if killed by the player
+    (50006070) Ivory Talisman (100.00%)
+(6071) -- Rhea of Thorolund drop in Undead Parish if killed by Petrus of Thorolund
+    (50006071) Pendant (100.00%)
+(6072) -- Rhea of Thorolund additional drop if killed by anyone
+    (50006072) Humanity x7 (100.00%)
+(6080) -- Petrus of Thorolund drop if he has killed Rhea of Thorolund
+    (50006080) Ivory Talisman (100.00%)
+(6081) -- Petrus of Thorolund drop
+    (50006081) Humanity x2 (100.00%)
+(6190) -- Andre of Astora shop item (and drop #1)
+    (11017140) Crest of Artorias (100.00%)
+(6191) -- Andre of Astora drop #2
+    (50006190) Humanity x3 (100.00%)
+(6230) -- Undead Merchant shop item (and drop #1)
+    (11017020) Orange Guidance Soapstone (100.00%)
+(6231) -- Undead Merchant shop item (and drop #2)
+    (11017030) Residence Key (100.00%)
+(6232) -- Undead Merchant drop #3
+    (50006230) Humanity (100.00%)
+(6233) -- Undead Merchant shop item (and drop #4)
+    (51100050) Twin Humanities (100.00%)
+(6281) -- Seigmeyer of Catarina drop #2
+    (50006280) Humanity x3 (100.00%)
+(6300) -- Lautrec of Carim drop
+    (50006300) Ring of Favor and Protection (100.00%)
+    (50006300) Humanity x5 (100.00%)
+(6310) -- Shiva of the East drop
+    (51600180) Astora's Straight Sword (100.00%)
+(6320) -- Patches drop
+    (51700950) Enchanted Falchion (100.00%)
+(6371) -- Oswald of Carim drop
+    (50006371) Twin Humanities x2 (100.00%)
+(6420) -- Shiva of the East's ninja bodyguard drop
+    (50006420) Dark Wood Grain Ring (100.00%)
+    (50006420) Humanity (100.00%)
+(6530) -- Maneater Mildred drop
+    (50006020) Sunlight Shield (100.00%)
+(6550) -- Paladin Leeroy drop
+    (51300070) Lucerne (100.00%)
+(6560) -- Kirk, Knight of Thorns drop #1
+    (51812030) None (67.00%), Greatsword (33.00%) --> (100%) if 3rd
+(6561) -- Kirk, Knight of Thorns drop #2
+    (50006330) None (67.00%), Scimitar (33.00%) --> (100%) if 3rd
+(6570) -- Xanthous King Jeremiah drop
+    (50006530) Butcher Knife (100.00%)
+(6580) -- Havel the Rock drop
+    (50006580) Havel's Ring (100.00%)
+(6600) -- Undead Prince Ricard drop
+    (51700960) Moonlight Greatsword (100.00%)
+(6620) -- Daughter of Chaos (in Lost Izalith) drop
+    (50006620) Izalith Catalyst (100.00%)
+(6741) -- Lord's Blade Ciaran drop #2
+    (50000500) Lord's Blade Robe (100.00%)
+(7020) -- Hollow Knight Oscar of Astora Drop
+    (50006430) Longsword (100.00%)
+(7030) -- Big Hat Logan drop (after hollowing in Duke's Archives)
+    (50007030) Big Hat (100.00%)
+    (50007030) Tin Crystallization Ctlyst. (100.00%)
+    (50007030) Sorcery: White Dragon Breath (100.00%)
+(8000) -- Pharis the Archer (in Darkroot Garden) Drop
+    (50000220) Gravelord Sword (100.00%)
+(9010) -- Four Kings Boss Drop #2
+    (50007040) Humanity x4 (100.00%)
+(9040) -- Manus, Father of the Abyss Boss Drop #2
+    (50006050) Humanity x10 (100.00%)
+(1000000) -- Depths - Hidden in passage near Basilisks. Jump over gap.
+    (51000000) Humanity (100.00%)
+(1000010) -- Depths - On the ground as you approach the Channeler's fog wall.
+    (51000010) Soul of a Nameless Soldier (100.00%)
+(1000020) -- Depths - Surrounded by 5 rats; just after the locked bonfire room.
+    (51812040) Heavy Bolt x11 (100.00%)
+(1000030) -- Depths - In the flooded room. A Slime will fall on you.
+    (51000030) Soul of a Nameless Soldier (100.00%)
+(1000040) -- Depths - In the room with the two hollows before the torch hollow area.
+    (51000040) Large Soul of a Nameless Soldier (100.00%)
+(1000050) -- Depths - In the corner of the room with many curse statues.
+    (51000050) Large Soul of a Nameless Soldier (100.00%)
+(1000090) -- Depths - Above the Giant Rat area; fall down the chute by the Butcher.
+    (51510560) Dragon Tooth (100.00%)
+(1000100) -- Depths - Near the Channeler, hidden in a side area past the two rats in crates.
+    (51000100) Large Titanite Shard (100.00%)
+(1000120) -- Depths - On the ground in the side passage to the Giant Rat area.
+    (51000120) Soul of a Nameless Soldier (100.00%)
+(1000140) -- Depths - In the corner of the Giant Rat area.
+    (51000140) Soul of a Nameless Soldier (100.00%)
+(1000170) -- Depths - Hidden room near Basilisks.
+    (51000170) Ring of the Evil Eye (100.00%)
+(1000180) -- Depths - On the ground in passage after approaching the pair of Basilisks behind bars.
+    (51000180) Soul of a Nameless Soldier (100.00%)
+(1000190) -- Depths - Hidden in corner right before Gaping Dragon boss arena.
+    (51200200) Grass Crest Shield (100.00%)
+(1000210) -- Depths - On the ground in the Gaping Dragon boss arena.
+    (51000210) Standard Helm (100.00%)
+    (51000210) Hard Leather Armor (100.00%)
+    (51000210) Hard Leather Gauntlets (100.00%)
+    (51000210) Hard Leather Boots (100.00%)
+(1000240) -- Depths - Leaning against the bars in the Giant Rat area.
+    (51000240) Sewer Chamber Key (100.00%)
+(1000500) -- Depths - Chest near the Butcher.
+    (51000500) Large Ember (100.00%)
+(1010000) -- Undead Parish - In corner of lower floor of room with fog wall.
+    (51010000) Mystery Key (100.00%)
+(1010020) -- Lower Undead Burg - In side room of first ambush area.
+    (51812050) Warrior's Round Shield (100.00%)
+(1010040) -- Undead Parish - Upper floor of church, down long passage.
+    (51010040) Humanity (100.00%)
+(1010050) -- Undead Parish - On altar of church.
+    (51010050) Fire Keeper Soul (100.00%)
+(1010070) -- Undead Burg - On small ledge near start of area, by breakable barrels.
+    (51010070) Large Soul of a Lost Undead (100.00%)
+(1010080) -- Undead Burg - On ground near hanging hollow ambush.
+    (51010080) Rubbish (100.00%)
+(1010090) -- Undead Burg - On ledge outside room after jumping from roof of building.
+    (51020150) Zweihander (100.00%)
+(1010100) -- Undead Burg - At end of walkway after climbing ladder near start of area.
+    (51010100) Humanity (100.00%)
+(1010120) -- Undead Burg - On roof, reached by ladder after Undead Merchant.
+    (51010120) Throwing Knife x10 (100.00%)
+(1010130) -- Undead Burg - On ledge behind unlocked door near first bonfire.
+    (51400270) Falchion (100.00%)
+(1010140) -- Undead Parish - On ground near portcullis.
+    (51010140) Basement Key (100.00%)
+(1010160) -- Undead Burg - Guarded by Black Knight
+    (51010160) Blue Tearstone Ring (100.00%)
+(1010210) -- Undead Burg - On bridge guarded by Hellkite Dragon.
+    (51510990) Gargoyle Tail Axe (100.00%)
+(1010220) -- Undead Burg - On bridge guarded by Hellkite Dragon.
+    (51010220) Soul of a Nameless Soldier (100.00%)
+(1010260) -- Undead Parish - On walkway with archers overlooking bonfire.
+    (51010260) Alluring Skull x4 (100.00%)
+(1010280) -- Undead Parish - On rafter in room with fog wall.
+    (51010280) Large Soul of a Lost Undead (100.00%)
+(1010300) -- Undead Parish - In small side area guarded by Balder Knight
+    (50006310) Iron Round Shield (100.00%)
+(1010370) -- Lower Undead Burg - On corpse in barrel in alcove just before second ambush area.
+    (51010370) Large Soul of a Lost Undead (100.00%)
+(1010380) -- Lower Undead Burg - In side room of second ambush area.
+    (51010380) Thief Mask (100.00%)
+    (51010380) Black Leather Armor (100.00%)
+    (51010380) Black Leather Gloves (100.00%)
+    (51010380) Black Leather Boots (100.00%)
+    (51010380) Target Shield (100.00%)
+(1010400) -- Undead Burg - In hidden side room near start of area.
+    (51010400) Soul of a Lost Undead (100.00%)
+(1010430) -- Lower Undead Burg - Near door to the Depths.
+    (51010430) Large Soul of a Lost Undead (100.00%)
+(1010440) -- Undead Burg - Behind stairs of room with fog wall near start of area.
+    (51010440) Soul of a Lost Undead (100.00%)
+(1010450) -- Undead Burg - In chest in room under firebomb throwers.
+    (51010450) Black Firebomb x5 (100.00%)
+(1010460) -- Undead Burg - In chest overlooking stairs to watchtower.
+    (51010460) Gold Pine Resin x3 (100.00%)
+(1010470) -- Undead Burg - Near firebomb throwers.
+    (51010470) Soul of a Lost Undead (100.00%)
+(1010480) -- Undead Burg - In crate after Taurus Demon
+    (51010480) Large Soul of a Lost Undead (100.00%)
+(1010490) -- Lower Undead Burg - Near cluster of torch hollows.
+    (51010490) Twin Humanities (100.00%)
+(1010500) -- Undead Parish - In side room of upper floor of church.
+    (51010500) Large Soul of a Nameless Soldier (100.00%)
+(1010510) -- Lower Undead Burg - In locked room with Griggs.
+    (51010510) Sorcerer Hat (100.00%)
+    (51010510) Sorcerer Cloak (100.00%)
+    (51010510) Sorcerer Gauntlets (100.00%)
+    (51010510) Sorcerer Boots (100.00%)
+    (51010510) Sorcerer's Catalyst (100.00%)
+(1010520) -- Undead Parish - Outside front entrance to the church.
+    (51010540) Pike (100.00%)
+(1020000) -- Firelink Shrine - On corpse in well near bonfire.
+    (51020000) Humanity x3 (100.00%)
+(1020010) -- Firelink Shrine - In graveyard to the left as you enter.
+    (51020010) Large Soul of a Lost Undead (100.00%)
+(1020020) -- Firelink Shrine - In graveyard, in small circle of gravestones near edge.
+    (51210930) Guardian Tail (100.00%)
+(1020030) -- Firelink Shrine - Near middle of graveyard.
+    (51020030) Large Soul of a Lost Undead (100.00%)
+(1020040) -- Firelink Shrine - On ledge on the outside of the aqueduct.
+    (51020040) Soul of a Lost Undead (100.00%)
+(1020050) -- Firelink Shrine - On ledge above water area.
+    (51020050) Soul of a Lost Undead (100.00%)
+(1020060) -- Firelink Shrine - On ledge near elevator.
+    (51020060) Soul of a Lost Undead (100.00%)
+(1020070) -- Firelink Shrine - In chest at edge of cliff above graveyard.
+    (51020070) Lloyd's Talisman x4 (100.00%)
+(1020090) -- Firelink Shrine - Hidden in corner near graveyard stairs.
+    (51020090) Soul of a Lost Undead (100.00%)
+(1020110) -- Firelink Shrine - In side passage near stairs to aqueduct.
+    (51020110) Firebomb x6 (100.00%)
+(1020120) -- Firelink Shrine - On cliff before stairs to aqueduct.
+    (51020120) Soul of a Lost Undead (100.00%)
+(1020130) -- Firelink Shrine - On bridge underneath aqueduct.
+    (51020130) Ring of Sacrifice (100.00%)
+(1020140) -- Firelink Shrine - At end of aqueduct near rat.
+    (51020140) Soul of a Lost Undead (100.00%)
+(1020150) -- Firelink Shrine - Near large group of skeletons in graveyard.
+    (51812060) Leather Shield (100.00%)
+(1020160) -- Firelink Shrine - Near group of skeletons in graveyard.
+    (51812070) Warpick (100.00%)
+(1020170) -- Firelink Shrine - On cliff at the end of graveyard.
+    (51020170) Binoculars (100.00%)
+(1020180) -- Firelink Shrine - In middle chest in secret area below elevator.
+    (51812080) Dagger (100.00%)
+(1020190) -- Firelink Shrine - In rightmost chest in secret area below elevator.
+    (51020190) Homeward Bone x6 (100.00%)
+(1020200) -- Firelink Shrine - In leftmost chest in secret area below elevator.
+    (51020200) Cracked Red Eye Orb x4 (100.00%)
+(1020210) -- Firelink Shrine - On top of roof. Use elevator to access.
+    (51020210) Undead Asylum F2 West Key (100.00%)
+(1100010) -- Painted World - On stairs near beginning of area.
+    (51100010) Soul of a Proud Knight (100.00%)
+(1100020) -- Painted World - On small balcony of first building in area.
+    (11017210) Dried Finger (100.00%)
+(1100030) -- Painted World - In basement of first building in area.
+    (51100030) Soul of a Brave Warrior (100.00%)
+(1100040) -- Painted World - On ledge near archers, guarded by hanging hollow.
+    (51100040) Large Soul of a Proud Knight (100.00%)
+(1100060) -- Painted World - On circular room ledge, accessed from the annex.
+    (51100060) Mask of Velka (100.00%)
+    (51100060) Black Cleric Robe (100.00%)
+    (51100060) Black Manchette (100.00%)
+    (51100060) Black Tights (100.00%)
+(1100070) -- Painted World - On upper floor of second building in area.
+    (51100070) Soul of a Brave Warrior (100.00%)
+(1100090) -- Painted World - On roof of building in annex, guarded by Crow Demons.
+    (51100090) Miracle: Vow of Silence (100.00%)
+(1100100) -- Painted World - On ledge in basement of second building in area. Jump from the path behind the breakable boards in the annex to reach.
+    (51100100) Gold Coin (100.00%)
+(1100120) -- Painted World - In center of large underground area, with Bonewheel Skeletons.
+    (51100120) Soul of a Proud Knight (100.00%)
+(1100130) -- Painted World - In large underground area near illusory wall.
+    (51100130) Soul of a Brave Warrior (100.00%)
+(1100140) -- Painted World - At end of underground passages, guarded by a Bonewheel Skeleton.
+    (51100140) Annex Key (100.00%)
+(1100150) -- Painted World - Appears at end of area if Xanthous King Jeremiah has been defeated.
+    (51100150) Xanthous Crown (100.00%)
+    (51100150) Xanthous Overcoat (100.00%)
+    (51100150) Xanthous Gloves (100.00%)
+    (51100150) Xanthous Waistcloth (100.00%)
+(1100160) -- Painted World - On small ledge overlooking main courtyard, accessible from stairs in courtyard.
+    (51100160) Ring of Sacrifice (100.00%)
+(1100170) -- Painted World - Hidden in corner of main courtyard, left of exit to circular room.
+    (51100170) Soul of a Brave Warrior (100.00%)
+(1100190) -- Painted World - Hidden in corner of side area.
+    (51100190) Pyromancy: Acid Surge (100.00%)
+(1100200) -- Painted World - Far item on bridge guarded by Undead Dragon.
+    (51010960) Uchigatana (100.00%)
+(1100210) -- Painted World - Near item on bridge guarded by Undead Dragon.
+    (51100210) Large Soul of a Proud Knight (100.00%)
+(1100230) -- Painted World - On a corpse hanging from rope in corner of main courtyard. Cut rope to access.
+    (51100230) Humanity (100.00%)
+(1100240) -- Painted World - On a corpse hanging from rope at start of area. Cut rope to access.
+    (51100240) Humanity (100.00%)
+(1100250) -- Painted World - On upper floor of second building in area.
+    (51100250) Egg Vermifuge (100.00%)
+(1100260) -- Painted World - On roof of first building in area.
+    (51100260) Soul of a Proud Knight (100.00%)
+(1100280) -- Painted World - Near cliff in side area.
+    (51100280) Soul of a Proud Knight (100.00%)
+(1100290) -- Painted World - On walkway above main door. Guarded by hanging hollows.
+    (51100290) Soul of a Proud Knight (100.00%)
+(1100300) -- Painted World - On cliff in side area.
+    (51100300) Large Soul of a Proud Knight (100.00%)
+(1100310) -- Painted World - On cliff in side area.
+    (51100310) Soul of a Proud Knight (100.00%)
+(1100320) -- Painted World - Hidden behind breakable boards in the annex.
+    (51010210) Claymore (100.00%)
+(1100330) -- Painted World - At top of broken circular path in circular room.
+    (51100330) Red Sign Soapstone (100.00%)
+(1100340) -- Painted World - Hidden in corner of area near outside of circular tower. Area must be fallen into.
+    (51100340) Soul of a Brave Warrior (100.00%)
+(1100350) -- Painted World - On ledge underneath broken circular path in circular room.
+    (51100350) Soul of a Brave Warrior (100.00%)
+(1100370) -- Painted World - In large open area in annex.
+    (51100370) Dark Ember (100.00%)
+(1100500) -- Painted World - In exterior basement area below second building in area.
+    (51100500) Painting Guardian Hood (100.00%)
+    (51100500) Painting Guardian Robe (100.00%)
+    (51100500) Painting Guardian Gloves (100.00%)
+    (51100500) Painting Guardian Waistcloth (100.00%)
+(1200010) -- Darkroot Garden - Lower section, at the base of a tree in a side passage.
+    (51000020) Greataxe (100.00%)
+(1200020) -- Darkroot Basin - On a ledge near the switchback leading from the Basin into the Garden.
+    (51200020) Leather Armor (100.00%)
+    (51200020) Leather Gloves (100.00%)
+    (51200020) Leather Boots (100.00%)
+    (51812800) Longbow (100.00%)
+    (51812180) Feather Arrow x16 (100.00%)
+(1200030) -- Darkroot Garden - Behind a rock on the thin path between the bonfire and Undead Parish.
+    (51200030) Large Soul of a Nameless Soldier (100.00%)
+(1200040) -- Darkroot Basin - In the center of the large area leading to the Hydra.
+    (51200040) Large Soul of a Nameless Soldier (100.00%)
+(1200060) -- Darkroot Garden - On a ledge overlooking the thin path between the bonfire and Undead Parish. Accessible from the lower Garden.
+    (51200060) Wolf Ring (100.00%)
+(1200070) -- Darkroot Garden - Surrounded by a group of enemies in the lower Garden.
+    (51200070) Elite Knight Helm (100.00%)
+    (51200070) Elite Knight Armor (100.00%)
+    (51200070) Elite Knight Gauntlets (100.00%)
+    (51200070) Elite Knight Leggings (100.00%)
+(1200080) -- Darkroot Garden - In a far corner of the upper Garden.
+    (51200080) Eastern Helm (100.00%)
+    (51200080) Eastern Armor (100.00%)
+    (51200080) Eastern Gauntlets (100.00%)
+    (51200080) Eastern Leggings (100.00%)
+(1200120) -- Darkroot Garden - In the upper Garden, just before the Giant Felines.
+    (51200021) Large Soul of a Brave Warrior (100.00%)
+    (51200021) Uchigatana (100.00%)
+(1200140) -- Darkroot Garden - At the top of the crumbling ruins accessed from the Moonlight Butterfly arena.
+    (51200140) Watchtower Basement Key (100.00%)
+(1200141) -- Darkroot Garden - At the top of the crumbling ruins accessed from the Moonlight Butterfly arena.
+    (51200141) Divine Ember (100.00%)
+(1200142) -- Darkroot Garden - At the top of the crumbling ruins accessed from the Moonlight Butterfly arena.
+    (51200220) Homeward Bone (100.00%)
+(1200150) -- Darkroot Basin - At the far end of the flooded basin; summon Dusk of Oolacile to make this item appear.
+    (51200150) Crown of Dusk (100.00%)
+    (51200150) Antiquated Dress (100.00%)
+    (51200150) Antiquated Gloves (100.00%)
+    (51200150) Antiquated Skirt (100.00%)
+(1200160) -- Darkroot Garden - Behind the large gravestone in Sif's arena.
+    (51200160) Hornet Ring (100.00%)
+(1200170) -- Darkroot Garden - In the small circular room on the path from the upper Garden to the lower Garden.
+    (51200170) Large Soul of a Nameless Soldier (100.00%)
+(1200180) -- Darkroot Garden - Hidden in a corner near the ledge in the lower Garden.
+    (51200180) Soul of a Proud Knight (100.00%)
+(1200190) -- Darkroot Basin - On a ledge accessible from the Basin by climbing a long ladder.
+    (51200190) Soul of a Brave Warrior (100.00%)
+(1200200) -- Darkroot Basin - At the bottom of the switchback leading from the Basin into the Garden.
+    (51812090) Black Knight Sword (100.00%)
+(1200210) -- Darkroot Basin - Near Dusk of Oolacile's summon sign.
+    (51200210) Knight Helm (100.00%)
+    (51200210) Knight Armor (100.00%)
+    (51200210) Knight Gauntlets (100.00%)
+    (51200210) Knight Leggings (100.00%)
+(1200500) -- Darkroot Garden - In the center of a pool of water in the upper Garden, surrounded by Mushroom People.
+    (51200500) Enchanted Ember (100.00%)
+(1200510) -- Darkroot Garden - Behind the tower leading from Alvina to the large area preceding Sif's arena.
+    (51200510) Stone Helm (100.00%)
+    (51200510) Stone Armor (100.00%)
+    (51200510) Stone Gauntlets (100.00%)
+    (51200510) Stone Leggings (100.00%)
+(1210010) -- Oolacile Sanctuary - Behind some rubble at little ways from the bonfire.
+    (51200120) Humanity (100.00%)
+    (51200120) Giant Shield (100.00%)
+(1210020) -- Royal Wood - Behind the elevator tower protected by several enemies.
+    (51210020) Soul of a Proud Knight (100.00%)
+(1210030) -- Royal Wood - On the ledge near several Scarecrows clipping trees. Picking this item up will attract the attention of the Scarecrows.
+    (51210030) Gold Coin (100.00%)
+(1210040) -- Royal Wood - On the edge of the clearing just before the bridge where Kalameet appears.
+    (51210010) Guardian Leggings (100.00%)
+    (51210010) Stone Greatsword (100.00%)
+(1210050) -- Royal Wood - On a ledge overlooking the bridge where Kalameet appears.
+    (51210050) Guardian Armor (100.00%)
+(1210060) -- Royal Wood - Up a side path after dropping down from a large slope protected by a couple of Scarecrows.
+    (51210060) Elizabeth's Mushroom (100.00%)
+(1210070) -- Royal Wood - Over a gap in the side of the area. A careful jump is required.
+    (51210070) Guardian Helm (100.00%)
+(1210080) -- Royal Wood - In a small clearing near the ledge overlooking the bridge where Kalameet appears.
+    (51210040) Buckler (100.00%)
+(1210090) -- Royal Wood - On a ledge that looks into the chasm between the two halves of the Wood.
+    (51210090) Large Soul of a Proud Knight (100.00%)
+(1210110) -- Oolacile Township - On the roof after the first bonfire.
+    (51210110) Large Soul of a Proud Knight (100.00%)
+(1210160) -- Oolacile Township - On a ledge on the outside of a crumbling house.
+    (51210160) Soul of a Brave Warrior (100.00%)
+(1210190) -- Oolacile Township - On the stairs leading nowhere on the outside of the large corrupted house.
+    (51210190) Soul of a Hero (100.00%)
+(1210210) -- Oolacile Township - In the first room of the large corrupted house.
+    (51210210) Rubbish (100.00%)
+(1210220) -- Royal Wood - On the ground in the center of Kalameet's arena.
+    (51210220) Soul of a Hero (100.00%)
+(1210230) -- Royal Wood - On the ground in the center of Kalameet's arena.
+    (51210230) Soul of a Brave Warrior (100.00%)
+(1210240) -- Royal Wood - On the ground in the center of Kalameet's arena.
+    (51210240) Soul of a Brave Warrior (100.00%)
+(1210250) -- Royal Wood - At the edge of Kalameet's arena, overlooking a chasm.
+    (51200010) Partizan (100.00%)
+(1210260) -- Oolacile Township - In a side room on the roof of a large building.
+    (51210260) Soul of a Brave Warrior (100.00%)
+(1210270) -- Chasm of the Abyss - In the first open area, behind a group of enemies.
+    (51210270) Dark Bead (100.00%)
+(1210280) -- Chasm of the Abyss - At the end of a thin ledge with several Humanity Sprites.
+    (51210280) Black Flame (100.00%)
+(1210290) -- Chasm of the Abyss - Down the ramp before Manus's arena, hidden in a side tunnel.
+    (51210290) White Titanite Slab (100.00%)
+(1210300) -- Chasm of the Abyss - Immediately before Manus's arena, guarded by several Humanity Sprites.
+    (51210300) Soul of a Hero (100.00%)
+(1210330) -- Chasm of the Abyss - Next to the Bloathead Sorcerer overlooking the large area with many Humanity Sprites.
+    (51210330) Humanity (100.00%)
+(1210340) -- Chasm of the Abyss - On the ledge after dropping down from the large area with many Humanity Sprites.
+    (51210340) Help me! Carving (100.00%)
+(1210350) -- Royal Wood - At the top of the elevator tower that leads down to Marvellous Chester.
+    (51210350) Guardian Gauntlets (100.00%)
+(1210390) -- Royal Wood - At the top of the ramp leading down to Kalameet's arena.
+    (51210390) Soul of a Brave Warrior (100.00%)
+(1210400) -- Royal Wood - At the top of a large slope protected by a couple of Scarecrows.
+    (51210400) Soul of a Brave Warrior (100.00%)
+(1210430) -- Oolacile Township - Hidden in a corner after descending a set of stairs near the end of the area.
+    (51210430) Soul of a Brave Warrior (100.00%)
+(1210440) -- Chasm of the Abyss - Underneath the end of the shattered pillar used as a ramp.
+    (51210440) Twin Humanities (100.00%)
+(1210450) -- Royal Wood - In a hidden path near Hawkeye Gough's room.
+    (51210450) Soul of a Hero (100.00%)
+(1210460) -- Oolacile Township - On a ledge on the outside of the upper floor of the large corrupted house.
+    (51210460) Twin Humanities (100.00%)
+(1210470) -- Royal Wood - Hidden in a far corner of the path leading to Kalameet's arena.
+    (51210470) Large Soul of a Brave Warrior (100.00%)
+(1210500) -- Royal Wood - In a pool of large water surrounded by enemies.
+    (51210500) Blue Titanite Slab (100.00%)
+(1210510) -- Oolacile Township - On the upper floor of the large corrupted house. Requires a jump, or opening an illusory wall with a light source.
+    (51210510) Red Titanite Chunk (100.00%)
+(1210520) -- Oolacile Township - In a crumbling house, behind an illusory wall that requires a light source to open.
+    (51210520) Silver Pendant (100.00%)
+(1210540) -- Oolacile Township - In a room with two Bloathead Sorcerers in a crumbling house.
+    (51210540) Dark Orb (100.00%)
+(1210550) -- Royal Wood - Hidden along the wall of Kalameet's arena.
+    (51210550) Titanite Slab (100.00%)
+(1211000) -- Oolacile Township - On a corpse dangling from a high platform in the large corrupted house.
+    (51211000) Dark Fog (100.00%)
+(1300000) -- Catacombs - In a nook in the room before the first rotating bridge.
+    (51300000) Large Soul of a Nameless Soldier (100.00%)
+(1300010) -- Catacombs - In a side room guarded by three skeletons and two spike statues. Just off the spiral staircase room.
+    (51300010) Soul of a Proud Knight (100.00%)
+(1300020) -- Catacombs - At the end of the room with the high ceiling past the Giant Skeleton, in an open coffin.
+    (51300020) Darkmoon Seance Ring (100.00%)
+(1300030) -- Catacombs - At the end of the coffin room, beyond the Prowling Demon.
+    (51300030) Eye of Death x3 (100.00%)
+(1300070) -- Catacombs - In a side room off the looping path where the second Necromancer flees.
+    (51700940) Crystal Knight Shield (100.00%)
+(1300100) -- Catacombs - On a small ledge in the pit leading down to Vamos.
+    (51300100) Green Titanite Shard (100.00%)
+(1300110) -- Catacombs - On a ledge above the third switch. Drop down from path above.
+    (51812100) Gargoyle's Shield (100.00%)
+(1300140) -- Catacombs - Above the room with the ladder and crumbling pits that lead down to the Black Knight.
+    (51300140) Large Soul of a Nameless Soldier (100.00%)
+(1300150) -- Catacombs - Near the Black Knight on a small ledge.
+    (51300150) Soul of a Proud Knight (100.00%)
+(1300190) -- Catacombs - On a small ledge near the summon sign for Paladin Leeroy.
+    (51300190) Priest's Hat (100.00%)
+    (51300190) Holy Robe (100.00%)
+    (51300190) Traveling Gloves (100.00%)
+    (51300190) Holy Trousers (100.00%)
+    (51812680) Mace (100.00%)
+(1300210) -- Catacombs - On a ledge overlooking the passage into the Tomb of the Giants. Enter from the Tomb of the Giants.
+    (51300210) Soul of a Proud Knight (100.00%)
+(1300220) -- Catacombs - On an upper ledge near the summon sign for Paladin Leeroy.
+    (51300220) Large Soul of a Nameless Soldier (100.00%)
+(1300230) -- Catacombs - In a hidden room up a ladder from the room overlooking the room after the second rotating bridge. Access from a side passage near the Giant Skeleton.
+    (51300230) Miracle: Tranquil Walk of Peace (100.00%)
+(1300240) -- Catacombs - Behind some pots near the switch for the first rotating bridge.
+    (51300240) Soul of a Proud Knight (100.00%)
+(1300250) -- Catacombs - In a small side room guarded by a spike statue, off the room with the spiral staircase.
+    (51300250) Soul of a Proud Knight (100.00%)
+(1310000) -- Tomb of the Giants - After the first slide, near a side slide.
+    (51310000) Large Soul of a Proud Knight (100.00%)
+(1310010) -- Tomb of the Giants - On a ledge overlooking the ladder into Pinwheel's arena. Access from the first large coffin room.
+    (51310010) Large Soul of a Proud Knight (100.00%)
+(1310020) -- Tomb of the Giants - On a small ledge after taking the side slide after the first slide.
+    (51310020) Humanity (100.00%)
+(1310030) -- Tomb of the Giants - In the pit that Patches kicks you into.
+    (51310030) Large Soul of a Proud Knight (100.00%)
+(1310040) -- Tomb of the Giants - In the second large coffin room, with many skeleton enemies.
+    (51310040) Soul of a Brave Warrior (100.00%)
+(1310050) -- Tomb of the Giants - In the pit that Patches kicks you into.
+    (51310050) Large Soul of a Proud Knight (100.00%)
+(1310070) -- Tomb of the Giants - At the edge of the first large coffin room, near the ladder.
+    (51310070) Large Soul of a Proud Knight (100.00%)
+(1310080) -- Tomb of the Giants - On a small side ledge in the first large coffin room.
+    (51310080) Eye of Death x3 (100.00%)
+(1310090) -- Tomb of the Giants - In the pit that Patches kicks you into.
+    (51300200) Murakumo (100.00%)
+(1310100) -- Tomb of the Giants - Up a small ramp in the pit that Patches kicks you into.
+    (51310100) White Titanite Chunk (100.00%)
+(1310110) -- Tomb of the Giants - On the edge of the large area just after the fog wall, near the Skeleton Archer.
+    (51310110) Soul of a Brave Warrior (100.00%)
+(1310120) -- Tomb of the Giants - Up the narrow path near the Black Knight.
+    (51010090) Standard Bolt x16 (100.00%)
+(1310140) -- Tomb of the Giants - Surrounded by a circle of Bone Towers, on an area that must be jumped to.
+    (51310140) Covetous Silver Serpent Ring (100.00%)
+    (51310140) Flamberge (100.00%)
+(1310160) -- Tomb of the Giants - In an alcove near a group of three Skeleton Beasts.
+    (51310160) White Titanite Chunk (100.00%)
+(1310180) -- Tomb of the Giants - On a ledge near the ladder that leads to the Golden Fog Gate.
+    (51310180) Soul of a Brave Warrior (100.00%)
+(1310200) -- Tomb of the Giants - In a side depression after entering the area before Gravelord Nito's arena.
+    (51310200) Soul of a Hero (100.00%)
+(1310220) -- Tomb of the Giants - At the end of a long tunnel off the area before Gravelord Nito's arena.
+    (51310220) White Titanite Slab (100.00%)
+(1310230) -- Tomb of the Giants - Around a corner just before the fog gate to Gravelord Nito's arena.
+    (51310230) Soul of a Hero (100.00%)
+(1310240) -- Tomb of the Giants - In Gravelord Nito's arena. Appears after you defeat Paladin Leeroy.
+    (51310240) Paladin Helm (100.00%)
+    (51310240) Paladin Armor (100.00%)
+    (51310240) Paladin Gauntlets (100.00%)
+    (51310240) Paladin Leggings (100.00%)
+(1310290) -- Tomb of the Giants - In the water in the area before Gravelord Nito's arena.
+    (51310290) White Titanite Chunk (100.00%)
+(1310300) -- Tomb of the Giants - On a small large accessible by falling out of the first large coffin room.
+    (51310300) Large Soul of a Proud Knight (100.00%)
+(1310500) -- Tomb of the Giants - At the end of the second large coffin room, guarded by several enemies.
+    (51310500) Large Divine Ember (100.00%)
+(1320000) -- Great Hollow - At the entrance from Blighttown, before the two illusory walls.
+    (51010130) Wooden Shield (100.00%)
+(1320020) -- Great Hollow - In the center of the hollow trunk. Jump from an upper branch to access.
+    (51320020) Cloranthy Ring (100.00%)
+(1320040) -- Great Hollow - At the end of a branch that wraps around the main trunk. Overlooks the area with three Basilisks.
+    (51320040) Titanite Chunk (100.00%)
+(1320050) -- Great Hollow - Around a corner near the area with three Basilisks.
+    (51320050) Large Soul of a Nameless Soldier (100.00%)
+(1320060) -- Great Hollow - On a lower branch accessible by dropping down from a branch above the false floor.
+    (51320060) Blue Titanite Chunk (100.00%)
+(1320070) -- Great Hollow - On a branch, nestled against the outside wall, accessible from dropping down from a branch above the false floor.
+    (51320070) White Titanite Chunk (100.00%)
+(1320080) -- Great Hollow - In the middle of a branch accessible by dropping down from a branch above the false floor. Requires a precise jump.
+    (51320080) Red Titanite Chunk (100.00%)
+(1320090) -- Great Hollow - On a branch, accessible by dropping through a hole in the false floor.
+    (51320090) Blue Titanite Chunk (100.00%)
+(1320100) -- Great Hollow - On a branch, accessible by dropping through a hole in the false floor near the outside wall.
+    (51320100) White Titanite Chunk (100.00%)
+(1320110) -- Great Hollow - On a path leading down to the mushrooms from the platform below the false floor.
+    (51320110) Large Soul of a Nameless Soldier (100.00%)
+(1320120) -- Great Hollow - On a mushroom off the main path.
+    (51320120) Titanite Chunk (100.00%)
+(1320140) -- Ash Lake - On the other side of the Great Hollow tree from the first bonfire.
+    (51320140) Dragon Scale (100.00%)
+(1320150) -- Ash Lake - In the hollow trunk lying on the side of the dune.
+    (51320150) Dragon Scale (100.00%)
+    (51320150) Washing Pole (100.00%)
+(1320160) -- Ash Lake - Behind a dune near the water's edge, just after the Man Eater Shells.
+    (51320160) Dragon Scale (100.00%)
+(1320170) -- Ash Lake - Hidden on a branch on the outside of the small tree containing Basilisks and Mushrooms.
+    (51320170) Miracle: Great Magic Barrier (100.00%)
+(1320180) -- Great Hollow - Just before the second illusory wall at the entrance from Blighttown.
+    (51320180) Twin Humanities (100.00%)
+(1320190) -- Great Hollow - On an upper branch, accessible by dropping down from a branch leading to the upper part of the area with three Basilisks.
+    (51320190) Red Titanite Chunk (100.00%)
+(1400020) -- Blighttown - In a side area after entering from the Depths.
+    (51400020) Soul of a Proud Knight (100.00%)
+(1400040) -- Blighttown - After sliding down a small slope, near the rickety bridge that can be bypassed, near the entrance from the Depths.
+    (51400040) Shadow Mask (100.00%)
+    (51400040) Shadow Garb (100.00%)
+    (51400040) Shadow Gauntlets (100.00%)
+    (51400040) Shadow Leggings (100.00%)
+(1400050) -- Blighttown - After climbing down a ladder near the rickety bridge that can be bypassed, near the entrance from the Depths.
+    (51400050) Large Soul of a Nameless Soldier (100.00%)
+(1400060) -- Blighttown - After walking over the unavoidable rickety bridge found by climbing down a ladder just before the first bonfire.
+    (51400060) Humanity (100.00%)
+(1400080) -- Blighttown - At the end of a small walkway found by climbing down a ladder just before the first bonfire.
+    (51400080) Blooming Purple Moss Clump x3 (100.00%)
+(1400090) -- Blighttown - In a small covered area just below the small slope after the avoidable rickety bridge.
+    (51400090) Soul of a Proud Knight (100.00%)
+(1400100) -- Blighttown - On a ledge after the small covered area. Jump from this ledge to reach the first bonfire.
+    (51400100) Soul of a Proud Knight (100.00%)
+(1400130) -- Blighttown - Just past the Parasitic Wall Hugger.
+    (51400130) Pyromancy: Power Within (100.00%)
+(1400140) -- Blighttown - In the middle of the cluster of walkways near the Parasitic Wall Hugger.
+    (51400140) Large Soul of a Nameless Soldier (100.00%)
+(1400150) -- Blighttown - In a corner of the platform found by descending the ladder after the first bonfire, past the Fire Dogs.
+    (51400150) Soul of a Proud Knight (100.00%)
+(1400160) -- Blighttown - At the end of a horizontal stone pillar just after the first bonfire.
+    (51812110) Shortsword (100.00%)
+(1400180) -- Blighttown - On a small platform in the large circular room.
+    (50006570) Notched Whip (100.00%)
+(1400190) -- Blighttown - At the end of the walkway beyond the long slippery branch. Can also be reached by dropping down from the Valley of Drakes entrance.
+    (51400190) Mask of the Sealer (100.00%)
+    (51400190) Crimson Robe (100.00%)
+    (51400190) Crimson Gloves (100.00%)
+    (51400190) Crimson Waistcloth (100.00%)
+    (51400190) Tin Banishment Catalyst (100.00%)
+(1400210) -- Blighttown - On a small ledge in the area with several Blowdart Snipers.
+    (51400200) Soul of a Proud Knight (100.00%)
+    (51400200) Claw (100.00%)
+(1400230) -- Blighttown - On Quelana of Izalith's island
+    (51400230) Large Titanite Shard (100.00%)
+(1400250) -- Blighttown - In the corner of the swamp, guarded by two Infested Barbarians who wield boulders.
+    (51400210) Demon's Great Hammer (100.00%)
+(1400260) -- Blighttown - On an island near the ramp leading to the elevator.
+    (51400260) Large Soul of a Proud Knight (100.00%)
+(1400270) -- Blighttown - Hidden in a corner in the swamp, directly across from the bonfire in the large recessed area.
+    (51000271) Tattered Cloth Hood (100.00%)
+    (51000271) Tattered Cloth Robe (100.00%)
+    (51000271) Tattered Cloth Manchette (100.00%)
+    (51000271) Heavy Boots (100.00%)
+    (51000271) Pyromancy: Poison Mist (100.00%)
+(1400280) -- Blighttown - In plain sight, just before the large recessed area, across from the bonfire.
+    (51400280) Large Soul of a Proud Knight (100.00%)
+(1400290) -- Blighttown - In the swamp below the ramp to the Great Hollow.
+    (51400290) Green Titanite Shard (100.00%)
+(1400300) -- Blighttown - In the corner behind the large tree, just past where Seigmeyer of Catarina stands.
+    (51400300) Large Titanite Shard (100.00%)
+(1400310) -- Blighttown - On the ramps that lead from the swamp into the wooden section to the Depths.
+    (51400270) Wanderer Hood (100.00%)
+    (51400270) Wanderer Coat (100.00%)
+    (51400270) Wanderer Manchette (100.00%)
+    (51400270) Wanderer Boots (100.00%)
+    (51400270) Falchion (100.00%)
+(1400320) -- Blighttown - In the swamp, in a corner beneath the ramps. Take a left from the swamp bonfire.
+    (51400320) Large Soul of a Proud Knight (100.00%)
+(1400340) -- Blighttown - On the roof of a wooden structure near the entrance from the Depths. Requires a running jump to reach.
+    (51400160) Eagle Shield (100.00%)
+(1400350) -- Blighttown - In a corner below the area with many Blowdart Snipers, guarded by several fire dogs.
+    (51400350) Fire Keeper Soul (100.00%)
+(1400360) -- Blighttown - Deep in a corner behind the large tree in the swamp.
+    (51510980) Occult Club (100.00%)
+(1400370) -- Quelaag's Domain - At the end of a long passage. Appears after defeating Dark Knight Kirk three times.
+    (51400370) Helm of Thorns (100.00%)
+    (51400370) Armor of Thorns (100.00%)
+    (51400370) Gauntlets of Thorns (100.00%)
+    (51400370) Leggings of Thorns (100.00%)
+(1400500) -- Blighttown - Right at the entrance from Valley of Drakes, just before the first ladder.
+    (51400500) Key to New Londo Ruins (100.00%)
+    (51400500) Crystal Greatsword (100.00%)
+(1400510) -- Blighttown - In the large circular room behind the swamp bonfire.
+    (51400510) Dragon Scale (100.00%)
+(1400520) -- Blighttown - At the end of the walkway beyond the long slippery branch. Can also be reached by dropping down from the Valley of Drakes entrance.
+    (51400520) Sorcery: Remedy (100.00%)
+(1410000) -- Lost Izalith - In the swamp pit with several Chaos Eaters.
+    (51410000) Red Titanite Chunk (100.00%)
+(1410010) -- Lost Izalith - On a raised platform in the room with the swamp pit.
+    (51410010) Red Titanite Chunk (100.00%)
+(1410020) -- Lost Izalith - In the swamp pit with several Chaos Eaters.
+    (51410020) Soul of a Brave Warrior (100.00%)
+(1410030) -- Lost Izalith - In the swamp pit with several Chaos Eaters.
+    (51410030) Green Titanite Shard x2 (100.00%)
+(1410050) -- Demon Ruins - On the hardened lava just before the first Capra Demon.
+    (51410050) Soul of a Proud Knight (100.00%)
+(1410060) -- Demon Ruins - On a small piece of hardened lava. Requires a jump over / run through lava to reach.
+    (51410060) Large Soul of a Proud Knight (100.00%)
+(1410080) -- Demon Ruins - Near the first bonfire.
+    (51410080) Soul of a Proud Knight (100.00%)
+(1410090) -- Demon Ruins - Hidden near the stairs that lead down from the area with several Capra Demons.
+    (51410090) Green Titanite Shard x2 (100.00%)
+(1410100) -- Demon Ruins - At the end of the side passage guarded by several Burrowing Rockworms.
+    (51410100) Large Flame Ember (100.00%)
+(1410140) -- Demon Ruins - Near the Golden Fog Gate, next to a Capra Demon.
+    (51410140) Soul of a Brave Warrior (100.00%)
+(1410160) -- Demon Ruins - On a ledge of the room that leads to the Chaos Servant Covenant door.
+    (51410160) Soul of a Brave Warrior (100.00%)
+(1410180) -- Demon Ruins - In Ceaseless Discharge's arena, on an altar.
+    (51410180) Gold-Hemmed Black Hood (100.00%)
+    (51410180) Gold-Hemmed Black Cloak (100.00%)
+    (51410180) Gold-Hemmed Black Gloves (100.00%)
+    (51410180) Gold-Hemmed Black Skirt (100.00%)
+(1410230) -- Demon Ruins - In a corner after Demon Firesage's arena, just before the elevator to Quelaag's Domain.
+    (51410230) Soul of a Brave Warrior (100.00%)
+(1410250) -- Demon Ruins - On a side ledge after the second bonfire, in the room leading to Centipede Demon's arena.
+    (51410250) Soul of a Brave Warrior (100.00%)
+(1410270) -- Demon Ruins - In Centipede Demon's arena, on a patch of hardened lava.
+    (51410270) Green Titanite Shard x2 (100.00%)
+(1410310) -- Lost Izalith - On a tendril of hardened lava near the first square tower in the Bounding Demon area.
+    (51410310) Soul of a Brave Warrior (100.00%)
+(1410320) -- Lost Izalith - On a small patch of hardened lava near the start of the Bounded Demon area.
+    (51410320) Soul of a Brave Warrior (100.00%)
+(1410330) -- Lost Izalith - Hidden in a corner in the Bounding Demon area. Requires a very long run through lava.
+    (51410330) Divine Blessing (100.00%)
+(1410340) -- Lost Izalith - Hidden in a corner in the Bounding Demon area. Requires a very long run through lava.
+    (51410340) Divine Blessing (100.00%)
+(1410360) -- Lost Izalith - On a ledge of the broken floor section above the second square tower in the Bounding Demon area.
+    (51410360) Twin Humanities (100.00%)
+(1410380) -- Lost Izalith - Hidden on a ledge in the main area just before the Bed of Chaos.
+    (51410380) Rare Ring of Sacrifice (100.00%)
+(1410390) -- Lost Izalith - Hidden in a corner just before the large staircase with the single Chaos Eater.
+    (51410390) Large Soul of a Brave Warrior (100.00%)
+(1410400) -- Lost Izalith - Hidden on a roof in the main area just before the Bed of Chaos.
+    (51410400) Soul of a Hero (100.00%)
+(1410410) -- Lost Izalith - At the end of a passage in the swamp area.
+    (51410410) Red Titanite Slab (100.00%)
+(1410500) -- Lost Izalith - Inside the first square tower in the Bounding Demon area.
+    (51410500) Soul of a Great Hero (100.00%)
+(1410510) -- Demon Ruins - Just before the large staircase leading from the first bonfire to the Golden Fog Gate. Where the Centipede Demon is hanging.
+    (51410510) Soul of a Proud Knight (100.00%)
+(1410520) -- Lost Izalith - Hidden around the corner just past the entrance to the Bed of Chaos arena.
+    (51410520) Pyromancy: Chaos Fire Whip (100.00%)
+(1410530) -- Demon Ruins - In a large pool of unhardened lava, guarded by several Taurus Demons.
+    (51410530) Chaos Flame Ember (100.00%)
+(1500000) -- Sen's Fortress - At the end of the large straight ball ramp near Seigmeyer of Catarina, in the small room.
+    (51500000) Ring of Steel Protection (100.00%)
+(1500010) -- Sen's Fortress - In the corner of the entrance area with the arrow trap.
+    (51500010) Soul of a Brave Warrior (100.00%)
+(1500020) -- Sen's Fortress - Just past the second set of swinging blades. Guarded by an arrow trap.
+    (51500020) Large Titanite Shard x2 (100.00%)
+(1500040) -- Sen's Fortress - In the tower guarded by Undead Prince Ricard.
+    (51500040) Divine Blessing (100.00%)
+(1500060) -- Sen's Fortress - In the central area with the cell doors, accessible by dropping off the ball spiral staircase onto the small platform.
+    (51500060) Black Sorcerer Hat (100.00%)
+    (51500060) Black Sorcerer Cloak (100.00%)
+    (51500060) Black Sorcerer Gauntlets (100.00%)
+    (51500060) Black Sorcerer Boots (100.00%)
+    (51500060) Sorcery: Hush (100.00%)
+(1500070) -- Sen's Fortress - In the corner of the room that the ball spiral staircase leads into.
+    (51500070) Covetous Gold Serpent Ring (100.00%)
+(1500080) -- Sen's Fortress - At the end of a passage just after the blades after exiting the ball mechanism room.
+    (51500080) Large Titanite Shard x2 (100.00%)
+(1500090) -- Sen's Fortress - In a corner of the roof of the Fortress, guarded by a Balder Knight.
+    (51500090) Flame Stoneplate Ring (100.00%)
+(1500100) -- Sen's Fortress - In the tower guarded by Undead Prince Ricard.
+    (51500100) Rare Ring of Sacrifice (100.00%)
+(1500150) -- Sen's Fortress - At the end of the walkway found at the bottom of Crestfallen Merchant's tower.
+    (51500150) Cage Key (100.00%)
+(1500300) -- Sen's Fortress - On a small ledge, accessible by dropping off the side of large straight ball ramp near Seigmeyer of Catarina.
+    (51310120) Effigy Shield (100.00%)
+(1500310) -- Sen's Fortress - On a small platform. Drop off the ball spiral staircase
+    (51500310) Large Soul of a Proud Knight (100.00%)
+(1500320) -- Sen's Fortress - At the edge of the platform above the single Prowling Demon who guards items.
+    (51500320) Slumbering Dragoncrest Ring (100.00%)
+(1500330) -- Sen's Fortress - Found by climbing the ladder out of the Prowling Demon area.
+    (51500330) Large Soul of a Proud Knight (100.00%)
+(1500350) -- Sen's Fortress - In the Prowling Demon area, behind the single Prowling Demon in its own small side area.
+    (51500350) Soul of a Brave Warrior (100.00%)
+(1500360) -- Sen's Fortress - In the Prowling Demon area, behind the single Prowling Demon in its own small side area.
+    (51600160) Composite Bow (100.00%)
+(1500400) -- Sen's Fortress - On the roof of the Fortress, near the broken wall where you can drop down to the bonfire.
+    (51500400) Large Soul of a Brave Warrior (100.00%)
+(1500410) -- Sen's Fortress - On the roof of the Fortress just before the path leading to the Berenike Knight.
+    (51500410) Large Titanite Shard x2 (100.00%)
+(1500420) -- Sen's Fortress - In the locked cage behind the breakable wall.
+    (51500420) Soul of a Hero (100.00%)
+(1500440) -- Sen's Fortress - On the roof of the Fortress, accessible by dropping down from the large walkway.
+    (51812120) Rapier (100.00%)
+    (51812120) Giant's Halberd (100.00%)
+(1510000) -- Anor Londo - Found in the remains of the chandelier in the painting room, after cutting it down from above.
+    (51510000) Sorcery: Great Magic Weapon (100.00%)
+(1510030) -- Anor Londo - In the circular area before Dark Sun Gwyndolin's arena.
+    (51510030) Ring of the Sun's Firstborn (100.00%)
+    (51510030) Demon's Spear (100.00%)
+(1510040) -- Anor Londo - On the ledge near the Giant Blacksmith's room, guarded by a Batwing Demon.
+    (51510040) Titanite Chunk (100.00%)
+(1510050) -- Anor Londo - On the rampart past one of the Silver Knight Archers on the roof.
+    (51510050) Soul of a Hero (100.00%)
+(1510060) -- Anor Londo - On the ledge on the outside of the cathedral. Accessible by dropping through the broken window on the second floor.
+    (51500110) Caestus (100.00%)
+(1510070) -- Anor Londo - In the corner of the painting room near the large painting, guarded by a single Painting Guardian.
+    (51510070) Black Iron Helm (100.00%)
+    (51510070) Black Iron Armor (100.00%)
+    (51510070) Black Iron Gauntlets (100.00%)
+    (51510070) Black Iron Leggings (100.00%)
+    (51812450) Greatsword (100.00%)
+    (51400310) Black Iron Greatshield (100.00%)
+(1510080) -- Anor Londo - Found on the upper area of the Dragonslayer Ornstein and Executioner Smough's arena, after invading Knight Lautrec of Carim.
+    (51510080) Helm of Favor (100.00%)
+    (51510080) Embraced Armor of Favor (100.00%)
+    (51510080) Gauntlets of Favor (100.00%)
+    (51510080) Leggings of Favor (100.00%)
+(1510510) -- Anor Londo - Hidden behind the bottom of the tower with the screw elevator.
+    (51510510) Demon Titanite (100.00%)
+(1510520) -- Anor Londo - On a ledge in the painting room. Requires a jump to reach.
+    (51510520) Divine Blessing (100.00%)
+(1510530) -- Anor Londo - In the hidden room behind the fireplace.
+    (51510530) Havel's Helm (100.00%)
+    (51510530) Havel's Armor (100.00%)
+(1510540) -- Anor Londo - In the hidden room behind the fireplace.
+    (51510540) Havel's Gauntlets (100.00%)
+    (51510540) Havel's Leggings (100.00%)
+(1510560) -- Anor Londo - In the hidden room behind the fireplace.
+    (51400310) Black Iron Greatshield (100.00%)
+(1510570) -- Anor Londo - In the hidden room behind the fireplace.
+    (51812130) Titanite Catch Pole (100.00%)
+(1510580) -- Anor Londo - In the room with many dragon trophies, guarded by a Silver Knight.
+    (51510580) Silver Knight Helm (100.00%)
+    (51510580) Silver Knight Armor (100.00%)
+(1510590) -- Anor Londo - In the room with many dragon trophies, guarded by a Silver Knight.
+    (51510590) Silver Knight Gauntlets (100.00%)
+    (51510590) Silver Knight Leggings (100.00%)
+(1510600) -- Anor Londo - In the room guarded by three Silver Knights. Seigmeyer of Catarina is trapped in the next room.
+    (51510600) Demon Titanite x2 (100.00%)
+(1510610) -- Anor Londo - Behind the Giant Blacksmith.
+    (51510610) Hawk Ring (100.00%)
+(1510620) -- Anor Londo - In the Darkmoon Tomb, accessible by defeating Dark Sun Gwyndolin.
+    (51510620) Miracle: Sunlight Blade (100.00%)
+(1510650) -- Anor Londo - In the Darkmoon Tomb, accessible by defeating Dark Sun Gwyndolin.
+    (51510650) None (100.00%)
+(1510660) -- Anor Londo - In the Darkmoon Tomb, accessible by defeating Dark Sun Gwyndolin.
+    (51510660) Brass Helm (100.00%)
+    (51510660) Brass Armor (100.00%)
+    (51510660) Brass Gauntlets (100.00%)
+    (51510660) Brass Leggings (100.00%)
+(1510670) -- Anor Londo - In the room that leads to the walkway to the Duke's Archives, guarded by two Sentinels.
+    (51510670) Twinkling Titanite (100.00%)
+(1510680) -- Anor Londo - In the room that leads to the walkway to Sen's Fortress, guarded by two Sentinels.
+    (51510680) Demon Titanite (100.00%)
+(1510690) -- Anor Londo - In a room across from the bonfire, guarded by a single Silver Knight.
+    (51510690) Sunlight Medal x3 (100.00%)
+(1510700) -- Anor Londo - Anor Londo - On the floor with mimics of the area with many rooms, in the room overlooking the Prowling Demon.
+    (51510700) Soul of a Hero (100.00%)
+(1600000) -- New Londo Ruins - Just around the corner outside the elevator to Firelink Shrine.
+    (51600000) Soul of a Nameless Soldier (100.00%)
+(1600020) -- New Londo Ruins - In a corner in the area before the bridge to the Ruins.
+    (51812140) Tower Shield (100.00%)
+(1600030) -- New Londo Ruins - In a small room accessible by a flooded bridge, guarded by a few ghosts.
+    (51600030) Fire Keeper Soul (100.00%)
+(1600040) -- New Londo Ruins - Hidden on a body in a pot looking over the flooded ruins.
+    (51600040) Transient Curse x2 (100.00%)
+(1600060) -- New Londo Ruins - On a ledge on the top floor of the main building.
+    (50000040) Pierce Shield (100.00%)
+(1600070) -- New Londo Ruins - On a ledge on the top floor of the main building, guarded by a Banshee, just past the fog gate.
+    (51600070) Transient Curse x2 (100.00%)
+(1600090) -- New Londo Ruins - On a covered ledge, just after the first fog wall.
+    (51600090) Large Soul of a Nameless Soldier (100.00%)
+(1600100) -- New Londo Ruins - In the small square tower after exiting Ingward's building.
+    (51600100) Green Titanite Shard (100.00%)
+(1600110) -- New Londo Ruins - At the end of a passage on the first floor of Ingward's building.
+    (51600110) Soul of a Proud Knight (100.00%)
+(1600120) -- New Londo Ruins - On the path from Ingward's building to the elevator leading to the lower Ruins.
+    (51600120) Large Soul of a Nameless Soldier (100.00%)
+(1600130) -- New Londo Ruins - On the roof of Ingward's building. Jump from the nearby ledge.
+    (51600130) Rare Ring of Sacrifice (100.00%)
+(1600140) -- New Londo Ruins - On a ledge on the outside of the first floor of Ingward's building.
+    (51600140) Cursebite Ring (100.00%)
+(1600150) -- New Londo Ruins - On a high ledge near Ingward's building.
+    (51600150) Humanity (100.00%)
+(1600160) -- New Londo Ruins - On a high ledge overlooking Valley of Drakes above the large gate.
+    (51400250) Great Club (100.00%)
+(1600170) -- Valley of Drakes - Outside the door leading to New Londo Ruins, across from the entrance to Blighttown.
+    (51600170) Large Soul of a Nameless Soldier (100.00%)
+(1600180) -- Valley of Drakes - Guarded by the Undead Dragon.
+    (50000530) Gold Tracer (100.00%)
+(1600190) -- Valley of Drakes - Guarded by the Undead Dragon.
+    (51600190) Soul of a Proud Knight (100.00%)
+(1600200) -- Valley of Drakes - Guarded by the Undead Dragon.
+    (50006560) Barbed Straight Sword (100.00%)
+(1600210) -- Valley of Drakes - In a hidden alcove guarded by a Drake.
+    (51600210) Humanity (100.00%)
+(1600220) -- Valley of Drakes - On the bridge guarded by several Drakes.
+    (51600220) Brigand Hood (100.00%)
+    (51600220) Brigand Armor (100.00%)
+    (51600220) Brigand Gauntlets (100.00%)
+    (51600220) Brigand Trousers (100.00%)
+    (51812510) Spider Shield (100.00%)
+(1600250) -- New Londo Ruins - In the small covered room leading into the first floor of the main building. Guarded by a Darkwraith.
+    (51600250) Large Soul of a Proud Knight (100.00%)
+(1600260) -- New Londo Ruins - At the rear of the main building, near the elevator to the top floor.
+    (51600260) Humanity (100.00%)
+(1600270) -- New Londo Ruins - On the second floor of the main building, on a ledge.
+    (51600270) Soul of a Brave Warrior (100.00%)
+(1600280) -- New Londo Ruins - Near the watery pool in the lower Ruins.
+    (51600280) Large Soul of a Proud Knight (100.00%)
+(1600290) -- New Londo Ruins - In the small room guarded by a Darkwraith. Behind an illusory wall in the lower Ruins.
+    (51600290) Titanite Chunk (100.00%)
+(1600310) -- New Londo Ruins - On a corpse hanging over the well in the lower Ruins.
+    (51600310) Cracked Red Eye Orb x6 (100.00%)
+(1600330) -- New Londo Ruins - In a large side area near the base of Ingward's building in the lower Ruins.
+    (51600330) Large Soul of a Proud Knight (100.00%)
+(1600360) -- Valley of Drakes - On a ledge near the entrance to Blighttown. Appears after the Four Kings have been defeated.
+    (51600360) Witch Hat (100.00%)
+    (51600360) Witch Cloak (100.00%)
+    (51600360) Witch Gloves (100.00%)
+    (51600360) Witch Skirt (100.00%)
+    (51600360) Beatrice's Catalyst (100.00%)
+(1600370) -- New Londo Ruins - On the stairs leading into the bottom of Ingward's building in the lower Ruins.
+    (51600370) Large Soul of a Proud Knight (100.00%)
+(1600380) -- Valley of Drakes - At the top of the tower guarded by several Drakes.
+    (51600380) Red Tearstone Ring (100.00%)
+(1600500) -- New Londo Ruins - On the third floor of the main building. Only accessible from the lower Ruins.
+    (51600500) Very Large Ember (100.00%)
+(1600510) -- New Londo Ruins - In the corner of the bottom floor of Ingward's building in the lower Ruins.
+    (51600510) Titanite Chunk (100.00%)
+(1600520) -- New Londo Ruins - On a corpse in a pot near the first bridge into the Ruins. The hollow Crestfallen Warrior spawns nearby.
+    (51600520) Transient Curse x2 (100.00%)
+(1700000) -- The Duke's Archives - Behind the staircase in the large area after the first bonfire.
+    (51700000) Soul of a Brave Warrior (100.00%)
+(1700010) -- The Duke's Archives - On the balcony on the second floor of the large area after the first bonfire.
+    (51700010) Twinkling Titanite (100.00%)
+(1700020) -- The Duke's Archives - On top of a bookshelf in the large area after the first bonfire. Can only be reached by dropping down to it.
+    (51500440) Sniper Crossbow (100.00%)
+(1700040) -- The Duke's Archives - In the room with the invincible Seath the Scaleless. Appears after Seath the Scaleless has been defeated.
+    (51700040) Soul of a Great Hero (100.00%)
+(1700050) -- The Duke's Archives - In the room with broken machinery. A fog wall nearby leads outside to the grounds.
+    (51700050) Prism Stone x20 (100.00%)
+(1700060) -- The Duke's Archives - On a ledge in the prison. Requires the Archive Tower Extra Key.
+    (51700060) Soul of a Brave Warrior (100.00%)
+(1700070) -- The Duke's Archives - Above the prison bonfire. Accessible from ledges near the prison exit.
+    (51700070) Maiden Hood (100.00%)
+    (51700070) Maiden Robe (100.00%)
+    (51700070) Maiden Gloves (100.00%)
+    (51700070) Maiden Skirt (100.00%)
+    (51700070) White Seance Ring (100.00%)
+(1700080) -- The Duke's Archives - In a side room in the prison. Requires the Archive Tower Extra Key. Rhea of Thorolund appears hollow here.
+    (51700080) Large Soul of a Brave Warrior (100.00%)
+(1700120) -- The Duke's Archives - In a corner of the grounds, near the bonfire balcony.
+    (51700120) Blue Titanite Chunk (100.00%)
+(1700150) -- Crystal Cave - Over the first invisible section, on a crystal. Before the first Moonlight Butterfly.
+    (51700150) Humanity (100.00%)
+(1700160) -- Crystal Cave - On a crystal. The invisible walkway to reach this item is twisting and confusing.
+    (51700160) Blue Titanite Slab (100.00%)
+(1700170) -- Crystal Cave - On a crystal, guarded by a golem. Just below the final invisible walkway.
+    (51700170) Blue Titanite Chunk (100.00%)
+(1700180) -- Crystal Cave - Hidden in a corner just after the final invisible walkway, near a Moonlight Butterfly.
+    (51700180) Soul of a Hero (100.00%)
+(1700200) -- The Duke's Archives - At the rear of the large cage in the prison, where Big Hat Logan is imprisoned.
+    (51700200) Fire Keeper Soul (100.00%)
+(1700210) -- The Duke's Archives - In a side cell in the prison, guarded by a Crystal Hollow.
+    (51700210) Archive Prison Extra Key (100.00%)
+(1700510) -- The Duke's Archives - On the second floor of the large area after the first bonfire.
+    (51700510) Twinkling Titanite (100.00%)
+(1700520) -- The Duke's Archives - On the third floor of the large area after the first bonfire. Can only be accessed from the second large area.
+    (51700520) Twinkling Titanite (100.00%)
+(1700530) -- The Duke's Archives - In the room with the invincible Seath the Scaleless. Appears after Seath the Scaleless has been defeated.
+    (51700530) Large Magic Ember (100.00%)
+(1700540) -- The Duke's Archives - On the fourth floor of the second large area, with the bonfire on the balcony.
+    (51700540) Sorcery: Strong Magic Shield (100.00%)
+(1700560) -- The Duke's Archives - In the side area with the freed Big Hat Logan.
+    (51700560) Blue Titanite Chunk (100.00%)
+(1700580) -- The Duke's Archives - In the room behind the movable bookcase.
+    (51700580) Six-Eyed Helm of the Channelers (100.00%)
+    (51700580) Robe of the Channelers (100.00%)
+    (51700580) Gauntlets of the Channelers (100.00%)
+    (51700580) Waistcloth of the Channelers (100.00%)
+(1700590) -- The Duke's Archives - In the room behind the movable bookcase.
+    (51700590) Archive Tower Giant Cell Key (100.00%)
+(1700600) -- The Duke's Archives - In the room behind the movable bookcase.
+    (51700600) Crystal Ember (100.00%)
+(1700630) -- The Duke's Archives - In the rear of the balcony of the prison where the lever of the noise mechanism is.
+    (51700630) Archive Tower Giant Door Key (100.00%)
+(1700640) -- The Duke's Archives - In the side area where the freed Big Hat Logan resides. Appears after the hollowed Big Hat Logan is defeated.
+    (51700640) Sage Robe (100.00%)
+    (51700640) Traveling Gloves (100.00%)
+    (51700640) Traveling Boots (100.00%)
+    (51700640) Logan's Catalyst (100.00%)
+(1700650) -- The Duke's Archives - In the grounds before Crystal Cave.
+    (51700650) Crystalline Helm (100.00%)
+    (51700650) Crystalline Armor (100.00%)
+    (51700650) Crystalline Gauntlets (100.00%)
+    (51700650) Crystalline Leggings (100.00%)
+(1800050) -- Kiln of the First Flame - On a charred bridge before the third Black Knight.
+    (51800050) Black Knight Helm (100.00%)
+    (51800050) Black Knight Armor (100.00%)
+    (51800050) Black Knight Gauntlets (100.00%)
+    (51800050) Black Knight Leggings (100.00%)
+(1810060) -- Northern Undead Asylum - On the second floor, on a crumbling staircase. Requires the Undead Asylum F2 West Key.
+    (51810060) Rusted Iron Ring (100.00%)
+(1810070) -- Northern Undead Asylum - Hidden behind a wall near the Great Crow.
+    (51810070) Soul of a Lost Undead (100.00%)
+(1810080) -- Northern Undead Asylum - On a corpse in the starting cell. Only appears after returning to the Asylum.
+    (51810080) Peculiar Doll (100.00%)
+(1810100) -- Northern Undead Asylum - Starting Weapon for Warrior class
+    (51810100) Guardian Tail (100.00%)
+(1810110) -- Northern Undead Asylum - Starting Shield for Warrior class
+    (51810110) Warrior's Round Shield (100.00%)
+(1810120) -- Northern Undead Asylum - Starting Weapon for Knight class
+    (51810120) Hammer of Vamos (100.00%)
+(1810130) -- Northern Undead Asylum - Starting Shield for Knight class
+    (51810130) Leather Shield (100.00%)
+(1810140) -- Northern Undead Asylum - Starting Weapon for Wanderer class
+    (51810140) Lucerne (100.00%)
+(1810150) -- Northern Undead Asylum - Starting Shield for Wanderer class
+    (51810150) Spider Shield (100.00%)
+(1810160) -- Northern Undead Asylum - Starting Weapon for Thief class
+    (51810160) Sunlight Straight Sword (100.00%)
+(1810170) -- Northern Undead Asylum - Starting Shield for Thief class
+    (51810170) Scimitar (100.00%)
+(1810180) -- Northern Undead Asylum - Starting Weapon for Bandit class
+    (51810180) Club (100.00%)
+(1810190) -- Northern Undead Asylum - Starting Shield for Bandit class
+    (51810190) Sunlight Shield (100.00%)
+(1810200) -- Northern Undead Asylum - Starting Weapon for Hunter class
+    (51810200) Barbed Straight Sword (100.00%)
+(1810210) -- Northern Undead Asylum - Starting Shield for Hunter class
+    (51810210) Skull Lantern (100.00%)
+(1810220) -- Northern Undead Asylum - Starting Bow & Arrows for Hunter class
+    (51810220) Short Bow (100.00%)
+    (51810220) Moonlight Arrow x30 (100.00%)
+(1810230) -- Northern Undead Asylum - Starting Weapon for Sorcerer class
+    (51810230) Dark Hand (100.00%)
+(1810240) -- Northern Undead Asylum - Starting Shield for Sorcerer class
+    (51810240) East-West Shield (100.00%)
+(1810250) -- Northern Undead Asylum - Starting Catalyst for Sorcerer class
+    (51810250) Beatrice's Catalyst (100.00%)
+(1810260) -- Northern Undead Asylum - Starting Weapon for Pyromancer class
+    (51810260) Dagger (100.00%)
+(1810270) -- Northern Undead Asylum - Starting Shield for Pyromancer class
+    (51810270) Sunlight Shield (100.00%)
+(1810280) -- Northern Undead Asylum - Starting Pyromancy Flame for Pyromancer class
+    (51810280) Pyromancy Flame+1 (100.00%)
+(1810290) -- Northern Undead Asylum - Starting Weapon for Cleric class
+    (51810290) Ghost Blade (100.00%)
+(1810300) -- Northern Undead Asylum - Starting Shield for Cleric class
+    (51810300) Crystal Ring Shield (100.00%)
+(1810310) -- Northern Undead Asylum - Starting Talisman for Cleric class
+    (51810310) Canvas Talisman (100.00%)
+(1810320) -- Northern Undead Asylum - Starting Weapon for Deprived class
+    (51810320) Caestus (100.00%)
+(1810330) -- Northern Undead Asylum - Starting Shield for Deprived class
+    (51810330) Tower Kite Shield (100.00%)
+(12020000) -- Huge Rat (in Depths) drop
+    (11307020) Humanity (100.00%)
+    (11307020) Crescent Axe (100.00%)
+(22300000) -- Stray Demon Boss Drop
+    (51700090) Titanite Slab (100.00%)
+(22310000) -- Demon Firesage Boss Drop
+    (51700660) Demon's Catalyst (100.00%)
+(23000000) -- Common drop table for Prowling Demon
+    (51600230) None (98.00%), Crystal Straight Sword (2.00%) --> (100%) if 8th
+(23000001) -- Catacombs Prowling Demon drop
+    (51600390) Demon Titanite (100.00%)
+(23000101) -- Undead Parish Prowling Demon / Weaker Sen's Fortress Prowling Demons drop
+    
+(23000201) -- Stronger Sen's Fortress Prowling Demons drop
+    
+(23000401) -- Anor Londo Prowling Demon drop
+    (51812150) Demon Titanite x2 (100.00%)
+(25100100) -- Undead Merchant drop #5
+    (51812160) Short Bow (100.00%)
+(25700100) -- Undead Parish Berenike Knight drop
+    (51812170) Titanite Shard (100.00%)
+(26400000) -- Andre of Astora drop #3
+    (51812180) Feather Arrow x16 (100.00%)
+(26500000) -- Common drop table for Necromancer
+    (51210250) None (98.00%), Gough's Great Arrow x3 (2.00%) --> (100%) if 6th
+(26600000) -- Common drop table for Butcher
+    (51812190) None (90.00%), Sack (10.00%) --> (100%) if 2nd
+(27100200) -- Duke's Archives special Crystal Golem drop, at the entrance. Rescue Dusk for this item to drop.
+    (51700930) Broken Pendant (100.00%)
+(27310000) -- Crossbreed Priscilla Tail Cut
+    (51812200) East-West Shield (100.00%)
+(27800000) -- Common drop table for Mimic
+    (51500990) None (99.90%), Symbol of Avarice (0.10%) --> (100%) if 7th
+(27800001) -- Sen's Fortress Mimic Drop
+    (51210080) Gough's Great Arrow x8 (100.00%)
+(27801001) -- Anor Londo Mimic (in the hidden fireplace room) Drop
+    (51000990) Dragon King Greataxe (100.00%)
+(27801011) -- Anor Londo Mimic (near the start, by the Sentinels) Drop
+    (50006320) Crescent Axe (100.00%)
+    (50006320) Shotel (100.00%)
+(27801021) -- Anor Londo Mimic (in the double spiral staircase area) Drop
+    (51510960) Silver Coin x5 (100.00%)
+(27801031) -- Anor Londo Mimic (in the double spiral staircase area) Drop
+    (51510950) Gold Coin (100.00%)
+(27802001) -- Duke's Archives Mimic (in the side room near the second bonfire) Drop
+    (51812210) Sniper Bolt x12 (100.00%)
+(27802011) -- Duke's Archives Mimic (on the second floor) Drop
+    (51812220) Black Knight Greatsword (100.00%)
+(27803001) -- Oolacile Township Mimic (upper floor of building) Drop
+    (51210980) Crest Key (100.00%)
+(27803101) -- Oolacile Township Mimic (circular platform after bridge) Drop
+    (51210920) Very good! Carving (100.00%)
+(27900000) -- Undead Burg Black Knight (guarding Blue Tearstone Ring location) Drop
+    (50000540) Gough's Greatbow (100.00%)
+(27900100) -- Undead Parish Black Knight (at top of tower near Hellkite Drake bonfire) Drop
+    (51812230) Demon's Great Hammer (100.00%)
+(27901000) -- Darkroot Garden Black Knight Drop
+    (51812240) Gargoyle's Halberd (100.00%)
+(27902000) -- Catacombs Black Knight Drop
+    (51210910) Cleansing Greatshield (100.00%)
+(27903000) -- Tomb of the Giants Black Knight Drop
+    (51812250) Broadsword (100.00%)
+(27907000) -- Northern Undead Asylum Black Knights Drop #1
+    (50000380) Dark Hand (100.00%)
+(27907001) -- Northern Undead Asylum Black Knights Drop #2
+    
+(28400200) -- Painted World special Engorged Zombie Drop
+    (51100980) Pyromancy: Fire Surge (100.00%)
+(28600000) -- Sen's Fortress Giant drop
+    
+(28600100) -- Giant Blacksmith drop
+    (51812260) Battle Axe (100.00%)
+    (51812260) Demon Great Machete (100.00%)
+(29200000) -- Blacksmith Vamos drop
+    (51812270) Light Crossbow (100.00%)
+(32100100) -- Eingyi drop
+    (51400980) Egg Vermifuge x2 (100.00%)
+(33000000) -- Crystal Lizard common drop
+    
+(33200000) -- Pinwheel Boss Drop #2
+    (51812280) Mask of the Father (100.00%)
+(33300100) -- Duke's Archives special Picasa #1 Drop
+    (51700980) Miracle: Soothing Sunlight (100.00%)
+(33300200) -- Duke's Archives special Picasa #2 Drop
+    (51700970) Miracle: Bountiful Sunlight (100.00%)
+(34200000) -- Painted World Undead Dragon Drop
+    (51812290) Dragon Scale (100.00%)
+(34200200) -- Valley of Drakes Undead Dragon Drop
+    (51812300) Dragon Scale (100.00%)
+(34310000) -- Hellkite Dragon Tail Cut
+    (51812310) Large Leather Shield (100.00%)
+(34510000) -- Everlasting Dragon Tail Cut
+    (50006550) Sanctus (100.00%)
+(34600000) -- Common drop for Armored Tusk
+    (51812320) None (80.00%), Fang Boar Helm (20.00%) --> (100%) if 3rd
+(34720000) -- Sanctuary Guardian Tail Cut
+    (51510940) Blacksmith Giant Hammer (100.00%)
+(34720010) -- Lesser Sanctuary Guardian #1 Tail Cut
+    (51812330) Skull Lantern (100.00%)
+(34720020) -- Lesser Sanctuary Guardian #2 Tail Cut
+    (51500300) Shotel (100.00%)
+(34800100) -- Lost Izalith special red-eyed Chaos Bug Drop
+    (51410990) Sunlight Maggot (100.00%)
+(35300000) -- Ash Lake Hydra Drop
+    (51812340) Dragon Scale x2 (100.00%)
+(35300100) -- Darkroot Garden Hydra Drop
+    (51812350) Dragon Scale (100.00%)
+    (51812350) Dusk Crown Ring (100.00%)
+(40900000) -- Marvellous Chester Drop
+    (51210990) Snickering Top Hat (100.00%)
+    (51210990) Chester's Long Coat (100.00%)
+    (51210990) Chester's Gloves (100.00%)
+    (51210990) Chester's Trousers (100.00%)
+(41100001) -- Hawkeye Gough Drop #2
+    (50000510) Gough's Armor (100.00%)
+    (50000510) Mace (100.00%)
+(41601000) -- Oolacile Township special Bloathead Sorcerer (on ledge outside crumbling tower) Drop
+    (51210960) I'm sorry Carving (100.00%)
+(45110000) -- Black Dragon Kalameet Tail Cut
+    (51700020) Avelyn (100.00%)
+(45200000) -- Drop after saving Sif in Chasm of the Abyss
+    (51510060) Dragonslayer Arrow (100.00%)
+(52610000) -- Gaping Dragon Tail Cut
+    (51500360) Scythe (100.00%)
+(52710000) -- Super Ornstein Drop
+    (51812360) Leo Ring (100.00%)
+(52910000) -- Seath the Scaleless Tail Cut
+    (51812370) Dark Silver Tracer (100.00%)
+(53400000) -- The Fair Lady Drop
+    (51400990) Fire Keeper Soul (100.00%)
+(53500000) -- Common drop #1 for all 4 Gargoyles
+    (51010990) None (97.00%), Blacksmith Hammer (3.00%) --> (100%) if 4th
+(53500001) -- Common drop for the 3 Gargoyles that have tails
+    (51600200) None (97.00%), Dragon Crest Shield (3.00%) --> (100%) if 3rd
+(53500002) -- Common drop #2 for all 4 Gargoyles
+    (51812380) None (97.00%), Gargoyle Helm (3.00%) --> (100%) if 4th
+(53520000) -- Bell Gargoyle #1 Tail Cut
+    (51210970) Obsidian Greatsword (100.00%)
+(53530000) -- Anor Londo Gargoyle #1 Tail Cut
+    (51000090) Spider Shield (100.00%)
+(60001101) -- Undead Merchant shop
+    (-1) Repair Powder (500 Souls)
+    (-1) Throwing Knife (10 Souls)
+    (-1) Firebomb (50 Souls)
+    (-1) Lloyd's Talisman (500 Souls)
+    (51812390) Black Knight Halberd (300 Souls)
+    (51812400) Black Knight Greataxe (600 Souls)
+    (51812410) Sunlight Straight Sword (600 Souls)
+    (51100200) Bloodshield (600 Souls)
+    (50006600) Ricard's Rapier (450 Souls)
+    (51210950) Guardian Tail (150 Souls)
+    (51010300) Knight Shield (350 Souls)
+    (51812420) Dragonslayer Greatbow (600 Souls)
+    (51600020) Estoc (1000 Souls)
+    (51812430) Reinforced Club (400 Souls)
+    (51812440) Small Leather Shield (600 Souls)
+    (51812450) Greatsword (800 Souls)
+    (51812460) Heater Shield (800 Souls)
+    (51100320) Velka's Rapier (1000 Souls)
+    (51010520) Halberd (800 Souls)
+    (-1) Large Arrow xInf (10 Souls)
+    (-1) Heavy Bolt xInf (50 Souls)
+    (-1) Wood Bolt xInf (3 Souls)
+    (-1) Feather Arrow xInf (30 Souls)
+    (-1) Feather Arrow xInf (100 Souls)
+    (-1) Standard Arrow xInf (10 Souls)
+    (51812470) Chain Helm (500 Souls)
+    (51812480) Chain Armor (800 Souls)
+    (51812490) Leather Gauntlets (500 Souls)
+    (51812500) Chain Leggings (500 Souls)
+(60001133) -- Undead Merchant + Domnhall of Zena shared shop item
+    (11007010) Bottomless Box (1000 Souls)
+(60001200) -- Female Undead Merchant shop
+    (-1) Bloodred Moss Clump (300 Souls)
+    (-1) Purple Moss Clump (500 Souls)
+    (-1) Blooming Purple Moss Clump (1000 Souls)
+    (-1) Poison Throwing Knife (100 Souls)
+    (-1) Dung Pie (200 Souls)
+    (-1) Alluring Skull (500 Souls)
+    (-1) Charcoal Pine Resin (500 Souls)
+    (11017190) Transient Curse x4 (4000 Souls)
+    (-1) Rotten Pine Resin (1000 Souls)
+    (-1) Homeward Bone (500 Souls)
+    (-1) Prism Stone (10 Souls)
+    (11027020) Humanity (5000 Souls)
+    (-1) Large Arrow xInf (100 Souls)
+    (-1) Poison Arrow xInf (100 Souls)
+    (-1) Purging Stone (6000 Souls)
+    (-1) Standard Arrow xInf (10 Souls)
+    (-1) Heavy Bolt xInf (50 Souls)
+    (-1) Wood Bolt xInf (3 Souls)
+    (-1) Wooden Arrow xInf (30 Souls)
+    (-1) Gough's Great Arrow xInf (100 Souls)
+    (-1) Standard Bolt xInf (10 Souls)
+(60001400) -- Andre of Astora shop item
+    (-1) Titanite Shard (800 Souls)
+(60001402) -- Andre of Astora + Giant Blacksmith + Blacksmith Vamos shared shop item
+    (11017150) Weapon Smithbox (2000 Souls)
+(60001403) -- Andre of Astora + Giant Blacksmith + Blacksmith Vamos shared shop item
+    (11017160) Armor Smithbox (2000 Souls)
+(60001404) -- Andre of Astora + Giant Blacksmith + Blacksmith Vamos + Undead Merchant shared shop item
+    (11017170) Repairbox (2000 Souls)
+(60001405) -- Andre of Astora shop
+    (51310090) Skull Lantern (1000 Souls)
+    (51812510) Spider Shield (1000 Souls)
+    (51812520) Large Arrow x16 (3000 Souls)
+    (51210940) Guardian Tail (1000 Souls)
+    (51400340) Iaito (800 Souls)
+    (51812530) Caduceus Kite Shield (200 Souls)
+    (51020180) Morning Star (2000 Souls)
+    (50006610) Spiked Shield (800 Souls)
+    (51812540) Balder Shield (1000 Souls)
+    (51010020) Mail Breaker (1000 Souls)
+    (-1) Large Arrow xInf (10 Souls)
+    (-1) Wooden Arrow xInf (50 Souls)
+    (-1) Standard Bolt xInf (3 Souls)
+    (-1) Standard Bolt xInf (30 Souls)
+    (-1) Fire Arrow xInf (100 Souls)
+    (-1) Standard Arrow xInf (10 Souls)
+(60001500) -- Domnhall of Zena shop
+    (11007000) Gold Pine Resin x3 (1000 Souls)
+    (51400180) Whip (4000 Souls)
+    (50007020) Crest Shield (6000 Souls)
+    (51320990) Dragon Greatsword (4000 Souls)
+    (51812550) Helm of the Wise (12000 Souls)
+    (51812560) Armor of the Glorious (15000 Souls)
+    (51812570) Gauntlets of the Vanquisher (10000 Souls)
+    (51812580) Boots of the Explorer (10000 Souls)
+    (-1) Standard Arrow xInf (10 Souls)
+    (-1) Sniper Bolt xInf (50 Souls)
+    (-1) Standard Arrow xInf (3 Souls)
+    (-1) Heavy Bolt xInf (30 Souls)
+    (-1) Standard Arrow xInf (100 Souls)
+    (-1) Heavy Bolt xInf (10 Souls)
+(60001550) -- Domnhall of Zena shop items after defeating Iron Golem
+    (11807020) Golem Helm (5000 Souls)
+    (11807030) Golem Armor (7000 Souls)
+    (11807040) Golem Gauntlets (5000 Souls)
+    (11807050) Golem Leggings (5000 Souls)
+(60001554) -- Domnhall of Zena shop items after defeating Super Smough
+    (11807060) Smough's Helm (6000 Souls)
+    (11807070) Smough's Armor (7000 Souls)
+    (11807080) Smough's Gauntlets (5000 Souls)
+    (11807090) Smough's Leggings (5000 Souls)
+(60001558) -- Domnhall of Zena shop items after defeating Super Ornstein
+    (11807100) Ornstein's Helm (7000 Souls)
+    (11807110) Ornstein's Armor (8000 Souls)
+    (11807120) Ornstein's Gauntlets (6000 Souls)
+    (11807130) Ornstein's Leggings (6000 Souls)
+(60001562) -- Domnhall of Zena shop items after defeating Dark Sun Gwyndolin
+    (11807230) Crown of the Dark Sun (10000 Souls)
+    (11807170) Moonlight Robe (10000 Souls)
+    (11807180) Moonlight Gloves (10000 Souls)
+    (11807190) Moonlight Waistcloth (10000 Souls)
+(60001566) -- Domnhall of Zena shop items after defeating Gwyn, Lord of Cinder (NG+)
+    (11807240) Crown of the Great Lord (20000 Souls)
+    (11807200) Robe of the Great Lord (20000 Souls)
+    (11807210) Bracelet of the Great Lord (20000 Souls)
+    (11807220) Anklet of the Great Lord (20000 Souls)
+(60001580) -- Domnhall of Zena shop item
+    (11007020) Master Key (5000 Souls)
+(60001581) -- Domnhall of Zena shop items after defeating Knight Artorias
+    (11217060) Helm of Artorias (20000 Souls)
+    (11217070) Armor of Artorias (20000 Souls)
+    (11217080) Gauntlets of Artorias (20000 Souls)
+    (11217090) Leggings of Artorias (20000 Souls)
+(60001600) -- Patches shop items
+    (11307000) Eye of Death x3 (3000 Souls)
+    (11027040) Divine Blessing (20000 Souls)
+    (-1) Prism Stone (10 Souls)
+    (11027050) Humanity x3 (10000 Souls)
+    (11307010) Twin Humanities (20000 Souls)
+    (11027090) Miracle: Heal (5000 Souls)
+    (11027100) Great Heal Excerpt (10000 Souls)
+    (51400360) Server (10000 Souls)
+    (51510570) Havel's Greatshield (3000 Souls)
+    (51812590) Canvas Talisman (1000 Souls)
+    (51812600) Thorolund Talisman (5000 Souls)
+    (51812610) Mask of the Father (8000 Souls)
+    (51812620) Mask of the Mother (8000 Souls)
+    (51812630) Mask of the Child (8000 Souls)
+    (51812640) Cleric Helm (5000 Souls)
+    (51812650) Cleric Armor (7000 Souls)
+    (51812660) Cleric Gauntlets (5000 Souls)
+    (51812670) Cleric Leggings (5000 Souls)
+(60001700) -- Shiva of the East shop items
+    (11407000) East Wood Grain Ring (10000 Souls)
+    (51812680) Mace (10000 Souls)
+    (51300110) Great Scythe (15000 Souls)
+    (51510970) Crystal Halberd (10000 Souls)
+    (51020160) Winged Spear (10000 Souls)
+    (51812690) Tower Kite Shield (5000 Souls)
+    (51320000) Plank Shield (20000 Souls)
+    (51010970) Gargoyle Tail Axe (10000 Souls)
+    (51812700) Greataxe (5000 Souls)
+    (51812710) Grant (15000 Souls)
+(60002000) -- Griggs of Vinheim shop items
+    (11027130) Sorcery: Soul Arrow (1000 Souls)
+    (11027140) Sorcery: Great Soul Arrow (6000 Souls)
+    (11027150) Sorcery: Heavy Soul Arrow (2000 Souls)
+    (11027160) Sorcery: Great Heavy Soul Arrow (8000 Souls)
+    (11027170) Magic Weapon (3000 Souls)
+    (11027180) Sorcery: Magic Shield (3000 Souls)
+    (11027190) Sorcery: Aural Decoy (1000 Souls)
+    (11027200) Sorcery: Fall Control (1500 Souls)
+    (11027210) Bellowing Dragoncrest Ring (20000 Souls)
+    (11027220) Lingering Dragoncrest Ring (20000 Souls)
+    (51812720) Sorcerer's Catalyst (500 Souls)
+(60002020) -- Griggs of Vinheim additional shop items after Big Hat Logan departs
+    (11027230) Sorcery: Homing Soulmass (20000 Souls)
+    (11027240) Soul Spear (40000 Souls)
+(60002100) -- Rickert of Vinheim shop items
+    (11607120) Sorcery: Soul Arrow (2000 Souls)
+    (11607130) Sorcery: Heavy Soul Arrow (4000 Souls)
+(60002200) -- Dusk of Oolacile + Elizabeth shared shop items
+    (11207000) Sorcery: Hidden Weapon (2000 Souls)
+    (11207010) Sorcery: Hidden Body (2000 Souls)
+    (11207020) Cast Light (1000 Souls)
+    (11207030) Sorcery: Repair (10000 Souls)
+    (11207040) Sorcery: Chameleon (3000 Souls)
+(60002205) -- Dusk of Oolacile shop item
+    (51812730) Oolacile Ivory Catalyst (1000 Souls)
+(60002400) -- Ingward shop items
+    (11607000) Sorcery: Resist Curse (5000 Souls)
+    (-1) Transient Curse (1000 Souls)
+(60003000) -- Laurentius shop items
+    (11407030) Pyromancy: Fireball (800 Souls)
+    (11407040) Fire Orb (8000 Souls)
+    (11407050) Pyromancy: Combustion (500 Souls)
+    (11407060) Iron Flesh (2000 Souls)
+    (11407070) Pyromancy: Flash Sweat (2000 Souls)
+(60003210) -- Eingyi shop items after infected with the Egg Parasite
+    (-1) Egg Vermifuge (1000 Souls)
+    (11407090) Pyromancy: Poison Mist (10000 Souls)
+    (11407100) Pyromancy: Toxic Mist (25000 Souls)
+(60003400) -- Quelana of Izalith shop items
+    (11407120) Pyromancy: Fireball (800 Souls)
+    (11407130) Fire Orb (8000 Souls)
+    (11407150) Pyromancy: Great Fireball (20000 Souls)
+    (11407160) Pyromancy: Firestorm (30000 Souls)
+    (11407170) Pyromancy: Fire Whip (10000 Souls)
+    (11407140) Pyromancy: Combustion (500 Souls)
+    (11407180) Great Combustion (5000 Souls)
+    (11407190) Pyromancy: Undead Rapport (10000 Souls)
+(60004000) -- Petrus of Thorolund shop items
+    (11027260) Miracle: Heal (4000 Souls)
+    (11027270) Great Heal Excerpt (10000 Souls)
+    (11027280) Homeward (8000 Souls)
+    (11027290) Miracle: Force (4000 Souls)
+    (11017180) Seek Guidance (2000 Souls)
+    (51812740) Talisman (1000 Souls)
+    (51812750) Thorolund Talisman (5000 Souls)
+(60004200) -- Rhea of Thorolund shop items
+    (11017050) Divine Blessing (1000 Souls)
+    (11017060) Miracle: Heal (1000 Souls)
+    (11017070) Great Heal Excerpt (2000 Souls)
+    (11017080) Homeward (1000 Souls)
+    (11017090) Miracle: Force (1000 Souls)
+    (11017100) Miracle: Great Heal (10000 Souls)
+    (11017110) Miracle: Wrath of the Gods (10000 Souls)
+    (11017120) Seek Guidance (500 Souls)
+    (11017130) Miracle: Magic Barrier (6000 Souls)
+    (51812760) Talisman (200 Souls)
+(60004401) -- Oswald of Carim shop items
+    (11607110) Purging Stone x5 (3000 Souls)
+    (51812770) Indictment (200 Souls)
+    (11607030) Miracle: Karmic Justice (40000 Souls)
+    (51812780) Velka's Talisman (5000 Souls)
+    (11607050) Bloodbite Ring (10000 Souls)
+    (11607060) Poisonbite Ring (15000 Souls)
+    (11607080) Ring of Sacrifice x10 (5000 Souls)
+    (-1) Homeward Bone (500 Souls)
+(60005000) -- Big Hat Logan shop items
+    (11707000) Sorcery: Soul Arrow (1000 Souls)
+    (11707010) Sorcery: Great Soul Arrow (6000 Souls)
+    (11707020) Sorcery: Heavy Soul Arrow (2000 Souls)
+    (11707030) Sorcery: Great Heavy Soul Arrow (8000 Souls)
+    (11707060) Sorcery: Homing Soulmass (20000 Souls)
+    (11707070) Soul Spear (40000 Souls)
+    (11707040) Magic Weapon (3000 Souls)
+    (11707050) Sorcery: Magic Shield (3000 Souls)
+(60005020) -- Big Hat Logan additional shop items after moving to Duke's Archives
+    (11707090) Sorcery: Homing Crystal Soulmass (30000 Souls)
+    (11707100) Sorcery: Crystal Soul Spear (50000 Souls)
+    (11707110) Sorcery: Crystal Magic Weapon (20000 Souls)
+(60005300) -- Crestfallen Merchant shop
+    (-1) Green Blossom (1000 Souls)
+    (-1) Black Firebomb (500 Souls)
+    (-1) Titanite Shard (1000 Souls)
+    (-1) Large Titanite Shard (4000 Souls)
+    (-1) Green Titanite Shard (5000 Souls)
+    (11507030) Thunder Stoneplate Ring (15000 Souls)
+    (11507040) Spell Stoneplate Ring (15000 Souls)
+    (51812790) Spear (8000 Souls)
+    (51812800) Longbow (8000 Souls)
+    (51300990) Hammer of Vamos (4000 Souls)
+    (51010980) Drake Sword (8000 Souls)
+    (-1) Standard Arrow xInf (10 Souls)
+    (-1) Dragonslayer Arrow xInf (50 Souls)
+    (-1) Heavy Bolt xInf (100 Souls)
+    (-1) Large Arrow xInf (30 Souls)
+    (-1) Moonlight Arrow xInf (100 Souls)
+    (-1) Standard Bolt xInf (250 Souls)
+    (51812810) Catarina Helm (10000 Souls)
+    (51812820) Catarina Armor (10000 Souls)
+    (51812830) Catarina Gauntlets (7000 Souls)
+    (51812840) Catarina Leggings (7000 Souls)
+    (51812850) Steel Helm (5000 Souls)
+    (51812860) Steel Armor (8000 Souls)
+    (51812870) Steel Gauntlets (5000 Souls)
+    (51812880) Steel Leggings (5000 Souls)
+    (51812890) Balder Helm (5000 Souls)
+    (51812900) Balder Armor (8000 Souls)
+    (51812910) Balder Gauntlets (5000 Souls)
+    (51812920) Balder Leggings (5000 Souls)
+(60006100) -- Darkstalker Kaathe shop items
+    (-1) Cracked Red Eye Orb (3000 Souls)
+(60006200) -- Giant Blacksmith shop items
+    (51600060) Parrying Dagger (5000 Souls)
+    (51812930) Hand Axe (10000 Souls)
+    (-1) Wooden Arrow xInf (500 Souls)
+    (-1) Heavy Bolt xInf (500 Souls)
+    (-1) Sniper Bolt xInf (10 Souls)
+    (-1) Standard Arrow xInf (50 Souls)
+    (-1) Standard Bolt xInf (100 Souls)
+    (-1) Large Arrow xInf (700 Souls)
+    (-1) Large Arrow xInf (30 Souls)
+    (-1) Wooden Arrow xInf (100 Souls)
+    (-1) Standard Bolt xInf (250 Souls)
+    (51812940) Giant Helm (6000 Souls)
+    (51812950) Giant Armor (8000 Souls)
+    (51812960) Giant Gauntlets (6000 Souls)
+    (51812970) Giant Leggings (6000 Souls)
+    (-1) Titanite Shard (800 Souls)
+    (-1) Large Titanite Shard (3800 Souls)
+    (-1) Green Titanite Shard (4800 Souls)
+    (-1) Twinkling Titanite (8000 Souls)
+(60006300) -- Blacksmith Vamos shop items
+    (-1) Homeward Bone (500 Souls)
+    (-1) Titanite Shard (800 Souls)
+    (-1) Heavy Bolt xInf (10 Souls)
+    (-1) Lightning Bolt xInf (50 Souls)
+    (-1) Feather Arrow xInf (3 Souls)
+    (-1) Wood Bolt xInf (30 Souls)
+    (-1) Standard Bolt xInf (100 Souls)
+    (-1) Wood Bolt xInf (10 Souls)
+(60006410) -- Marvellous Chester shop items
+    (-1) Green Blossom (1200 Souls)
+    (-1) Bloodred Moss Clump (400 Souls)
+    (-1) Purple Moss Clump (600 Souls)
+    (-1) Blooming Purple Moss Clump (1500 Souls)
+    (-1) Throwing Knife (30 Souls)
+    (-1) Firebomb (100 Souls)
+    (-1) Alluring Skull (800 Souls)
+    (-1) Lloyd's Talisman (800 Souls)
+    (-1) Black Firebomb (800 Souls)
+    (-1) Homeward Bone (600 Souls)
+    (11217100) Humanity x13 (10000 Souls)
+    (-1) Standard Bolt xInf (20 Souls)
+    (-1) Sniper Bolt xInf (100 Souls)
+    (-1) Wooden Arrow xInf (200 Souls)
+    (-1) Large Arrow xInf (50 Souls)
+    (-1) Wood Bolt xInf (150 Souls)
+    (-1) Large Arrow xInf (400 Souls)
+(60006500) -- Elizabeth shop items
+    (-1) Repair Powder (300 Souls)
+    (51812980) Oolacile Ivory Catalyst (1000 Souls)
+(60006600) -- Hawkeye Gough shop items
+    (-1) Dung Pie (200 Souls)
+    (-1) Homeward Bone (300 Souls)
+    (-1) Prism Stone (10 Souls)
+    (11217010) Hello Carving (5 Souls)
+    (11217020) Thank you Carving (5 Souls)
+    (-1) Titanite Shard (800 Souls)
+    (-1) Large Titanite Shard (3800 Souls)
+    (-1) Green Titanite Shard (4800 Souls)
+    (-1) Heavy Bolt xInf (650 Souls)
+
+(12000000) -- Drop table for Undead Rat / Snow Rat
+    (-1) None (95.00%), Humanity (5.00%)
+(12010200) -- Drop table for Large Undead Rat
+    (-1) None (97.00%), Humanity (3.00%)
+(20600000) -- Drop table for Infested Ghoul (Sword)
+    (-1) None (97.00%), Battle Axe (2.00%), Cracked Round Shield (1.00%)
+(20600100) -- Drop table for Infested Ghoul (Spear)
+    (-1) None (98.00%), Short Bow (2.00%)
+(20600200) -- Drop table for Infested Ghoul (Corpse)
+    (-1) None (64.00%), Soul of a Lost Undead (20.00%), Large Soul of a Lost Undead (10.00%), Soul of a Nameless Soldier (5.00%), Humanity (1.00%)
+(22400000) -- Drop table for Capra Demon / Lesser Capra Demon
+    (-2) None (99.00%), Dark Hand (1.00%)
+(22500000) -- Drop table for Taurus Demon / Lesser Taurus Demon
+    (-1) None (97.00%), Longsword (2.00%), Hollow Soldier Shield (1.00%)
+(22600000) -- Drop table for Bat Wing Demon
+    (-1) None (94.00%), Ghost Blade (1.00%), Transient Curse x2 (5.00%)
+(22700000) -- Drop table for Mushroom Parent
+    (-1) Gold Pine Resin (80.00%), Gold Pine Resin x2 (20.00%)
+(22800000) -- Drop table for Mushroom Child
+    (-1) None (95.00%), Gold Pine Resin (5.00%)
+(23000501) -- Lost Izalith Prowling Demon drop
+    (-1) Demon Titanite x2 (100.00%)
+(23100000) -- Drop table for Crow Demon
+    (-1) None (94.00%), Souvenir of Reprisal (6.00%)
+(23300000) -- Drop table for Demonic Foliage
+    (-1) None (55.00%), Bloodred Moss Clump (20.00%), Purple Moss Clump (20.00%), Blooming Purple Moss Clump (5.00%)
+(23700000) -- Drop table for Channeler
+    (-1) None (95.00%), Pickaxe (5.00%)
+(23800000) -- Drop table for Stone Giant
+    (-1) None (97.00%), Giant's Halberd (2.00%), Giant Shield (1.00%)
+(23900000) -- Drop table for Darkwraith
+    (-1) None (91.00%), Titanite Chunk (8.47%), Titanite Chunk x2 (0.32%), Titanite Slab (0.21%)
+    (-2) None (99.00%), Dark Hand (1.00%)
+(24000000) -- Drop table for Painting Guardian
+    (-1) None (97.00%), Rapier (2.00%), Buckler (1.00%)
+    (-2) None (98.00%), Stone Greataxe (2.00%)
+(24100000) -- Drop table for Silver Knight (Sword)
+    (-1) None (98.00%), Large Club (2.00%)
+(24100300) -- Drop table for Silver Knight (Spear)
+    (-1) None (90.00%), Dragonslayer Arrow (7.00%), Dragonslayer Arrow x3 (3.00%)
+(24100400) -- Drop table for Silver Knight (Archer)
+    (-1) None (97.00%), Scimitar (2.00%), Red and White Round Shield (1.00%)
+(25000000) -- Drop table for Hollow (Sword)
+    (-1) None (98.00%), Spear (2.00%)
+(25000200) -- Drop table for Hollow (Bow)
+    (-1) None (98.00%), Flamberge (2.00%)
+(25200000) -- Drop table for Undead Assassin
+    (-1) None (94.00%), Greatsword (2.00%), Greataxe (2.00%), Tower Shield (2.00%)
+(25300200) -- Drop table for Blowdart Sniper
+    (-1) Purple Moss Clump (70.00%), Purple Moss Clump x2 (30.00%)
+    (-2) None (90.00%), Blooming Purple Moss Clump (10.00%)
+(25400000) -- Drop table for Armored Hollow (Sword)
+    (-1) None (97.00%), Silv. Knight Str. Sword (2.00%), Silver Knight Shield (1.00%)
+(25400100) -- Drop table for Armored Hollow (Axe)
+    (-1) None (95.00%), Demon's Greataxe (5.00%)
+(25400200) -- Drop table for Armored Hollow (Firebomb)
+    (-1) None (88.00%), Firebomb (10.00%), Firebomb x2 (2.00%)
+    (-2) None (99.00%), Hollow Warrior Helm (1.00%)
+    (-2) None (99.00%), Hollow Warrior Armor (1.00%)
+    (-2) None (99.00%), Hollow Warrior Waistcloth (1.00%)
+(25500000) -- Drop table for Undead Soldier (Spear)
+    (-1) None (97.00%), Spear (2.00%), Hollow Soldier Shield (1.00%)
+(25500100) -- Drop table for Undead Soldier (Sword)
+    (-1) None (98.00%), Longbow (2.00%)
+(25500200) -- Drop table for Undead Soldier (Crossbow)
+    (-1) None (98.00%), Balder Side Sword (1.00%), Balder Shield (1.00%)
+(25503000) -- Drop table for Undead Soldier (Sword) -- Northern Undead Asylum
+    (-1) None (96.00%), Stone Greatsword (2.00%), Stone Greatshield (2.00%)
+(25600000) -- Drop table for Balder Knight (Side Sword) -- Undead Parish
+    (-1) None (83.00%), Painting Guardian Sword (2.00%), Throwing Knife x2 (10.00%), Throwing Knife x5 (5.00%)
+(25600200) -- Drop table for Balder Knight (Rapier) -- Undead Parish
+    (-1) None (97.00%), Falchion (2.00%), Red and White Round Shield (1.00%)
+(25601000) -- Drop table for Balder Knight (Side Sword) -- Sen's Fortress
+    (-1) None (98.00%), Light Crossbow (2.00%)
+(25601100) -- Drop table for Balder Knight (Crossbow) -- Sen's Fortress
+    (-1) None (97.00%), Giant's Halberd (2.00%), Giant Shield (1.00%)
+(25601200) -- Drop table for Balder Knight (Rapier) -- Sen's Fortress
+    (-1) None (97.00%), Rapier (2.00%), Buckler (1.00%)
+(25700101) -- Drop table for Undead Parish Berenike Knight
+    (-1) None (97.00%), Longsword (2.00%), Hollow Soldier Shield (1.00%)
+(25701100) -- Drop table for Sen's Fortress Berenike Knight
+    (-1) None (94.00%), Jagged Ghost Blade (1.00%), Transient Curse x2 (5.00%)
+(25702000) -- Drop table for Painted World of Ariamis Berenike Knight
+    (-1) None (98.00%), Man-serpent Greatsword (2.00%)
+(26700000) -- Drop table for Ghost
+    (-1) None (94.00%), Greatsword (2.00%), Greataxe (2.00%), Tower Shield (2.00%)
+(26800000) -- Drop table for Wailing Ghost
+    (-1) None (98.00%), Light Crossbow (2.00%)
+(26900000) -- Drop table for Serpent Soldier
+    (-1) None (99.00%), Large Leather Shield (1.00%)
+(27000000) -- Drop table for Serpent Mage
+    (-1) None (99.00%), Murakumo (1.00%)
+(27100000) -- Drop table for Crystal Golem -- Duke's Archives / Crystal Cave
+    (-1) None (92.00%), Blue Titanite Chunk (8.00%)
+(27100100) -- Drop table for Crystal Golem -- Darkroot Garden
+    (-1) None (96.00%), Blue Titanite Chunk (4.00%)
+(27900001) -- Drop table for Black Knight (Sword)
+    (-1) Titanite Chunk (100.00%)
+(27900101) -- Drop table for Black Knight (Greatsword)
+    (-1) Titanite Chunk (100.00%)
+(27901001) -- Drop table for Black Knight (Halberd)
+    (-1) Blue Titanite Chunk (100.00%)
+(27902001) -- Drop table for Black Knight (Greataxe)
+    (-1) White Titanite Chunk (100.00%)
+(28000000) -- Drop table for Undead Crystal Soldier (Sword)
+    (-1) None (99.00%), Spear (1.00%)
+(28000100) -- Drop table for Undead Crystal Soldier (Bow)
+    (-1) None (99.00%), Channeler's Trident (1.00%)
+    (-2) None (81.00%), Bloodred Moss Clump (8.00%), Purple Moss Clump (8.00%), Blooming Purple Moss Clump (2.00%), Four-pronged Plow (1.00%)
+(28100000) -- Drop table for Infested Barbarian (Club)
+    (-1) None (98.00%), Longbow (2.00%)
+(28110000) -- Drop table for Infested Barbarian (Boulder)
+    (-1) None (97.00%), Shortsword (2.00%), Cracked Round Shield (1.00%)
+(28301000) -- Drop table for Phalanx
+    (-1) None (94.00%), Greatsword (2.00%), Greataxe (2.00%), Tower Shield (2.00%)
+(28600200) -- Drop table for Sen's Fortress boulder-dropping Giant
+    (-1) None (99.00%), Titanite Chunk (1.00%)
+(28700000) -- Drop table for Royal Sentinel
+    (-1) None (98.00%), Murakumo (2.00%)
+(28701000) -- Drop table for Giant Sentinel
+    (-1) None (98.00%), Demon's Spear (2.00%)
+(29000000) -- Drop table for Skeleton (Scimitar)
+    (-1) None (98.00%), Broken Straight Sword (2.00%)
+(29000100) -- Drop table for Skeleton (Bow)
+    (-1) None (97.00%), Bandit's Knife (2.00%), Target Shield (1.00%)
+(29000200) -- Drop table for Skeleton (Falchion)
+    (-1) None (98.00%), Balder Side Sword (1.00%), Balder Shield (1.00%)
+(29100000) -- Drop table for Giant Skeleton (Murakumo)
+    (-1) None (99.00%), Bonewheel Shield (1.00%)
+(29100100) -- Drop table for Giant Skeleton (Bow)
+    (-1) None (95.00%), Crystal Straight Sword (3.00%), Caduceus Kite Shield (2.00%)
+(29101400) -- Drop table for Gaint Skeleton (Murakumo) -- Only the one on the thin ledge leading to Nito's boss room
+    (-1) None (97.00%), Silver Knight Spear (2.00%), Silver Knight Shield (1.00%)
+(29300000) -- Drop table for Bonewheel Skeleton
+    (-1) None (98.00%), Broken Straight Sword (2.00%)
+(29400000) -- Drop table for Skeleton Baby
+    (-1) None (98.00%), Humanity (2.00%)
+(29600000) -- Drop table for Bone Tower
+    (-1) None (95.00%), White Titanite Chunk (5.00%)
+(32000000) -- Drop table for Slime
+    (-1) None (96.00%), Large Titanite Shard (2.00%), Green Titanite Shard (2.00%)
+(32100000) -- Drop table for Egg Carrier
+    (-1) None (95.00%), Egg Vermifuge (5.00%)
+(32300100) -- Drop table for Lesser Moonlight Butterfly
+    (-1) None (89.50%), Blue Titanite Chunk (10.00%), Blue Titanite Chunk x2 (0.30%), Blue Titanite Slab (0.20%)
+(32400000) -- Drop table for Chaos Eater
+    (-1) None (89.50%), Red Titanite Chunk (10.00%), White Titanite Chunk x2 (0.30%), Red Titanite Slab (0.20%)
+(32500000) -- Drop table for Man-Eater Shell
+    (-1) None (80.00%), Twinkling Titanite (20.00%)
+    (-2) None (90.00%), Purging Stone (10.00%)
+(32700000) -- Drop table for Basalisk
+    (-1) None (94.00%), Eye of Death (6.00%)
+(33000001) -- Drop table for Crystal Lizard (Great Hollow)
+    
+(33001001) -- Drop table for Crystal Lizard (Duke's Archives / Crystal Cave)
+    
+(33002001) -- Drop table for Crystal Lizard (Lost Izalith)
+    
+(33003001) -- Drop table for Crystal Lizard (Catacombs)
+    
+(33004001) -- Drop table for Crystal Lizard (Darkroot Basin)
+    
+(33005001) -- Drop table for Crystal Lizard (Tomb of the Giants)
+    
+(33006001) -- Drop table for Crystal Lizard (Undead Burg)
+    
+(33007001) -- Drop table for Crystal Lizard (Royal Wood after bridge with Kalameet)
+    
+(33007101) -- Drop table for Crystal Lizard (Royal Wood near elevator / Oolacile Township)
+    
+(33007201) -- Drop table for Crystal Lizard (Royal Wood in Kalameet's arena)
+    
+(33007301) -- Drop table for Crystal Lizard (Chasm of the Abyss)
+    
+(33200200) -- Drop table for Pinwheel Clone
+    (-1) None (94.00%), Mask of the Father (2.00%), Mask of the Mother (2.00%), Mask of the Child (2.00%)
+    (-2) None (89.50%), White Titanite Chunk (10.00%), White Titanite Chunk x2 (0.30%), White Titanite Slab (0.20%)
+(33300000) -- Drop table for Picasa
+    (-1) None (96.00%), Humanity (4.00%)
+(33700000) -- Drop table for Tree Lizard
+    (-1) None (90.00%), Egg Vermifuge (10.00%)
+(33800000) -- Drop table for Giant Leech
+    (-1) None (92.78%), Large Titanite Shard (5.15%), Green Titanite Shard x5 (2.06%)
+(33900000) -- Drop table for Burrowing Rockworm
+    (-1) None (71.43%), Green Titanite Shard (23.81%), Green Titanite Shard x2 (4.76%)
+    (-2) None (95.00%), Red Titanite Chunk (5.00%)
+(34100000) -- Drop table for Frog-Ray
+    (-1) None (60.00%), Green Blossom (25.00%), Green Blossom x2 (15.00%)
+(34800000) -- Drop table for Chaos Bug
+    (-1) None (96.50%), Red Titanite Chunk (0.50%), Sunlight Medal (3.00%)
+(35200200) -- Drop table for Drake
+    (-1) None (95.00%), Dragon Scale (5.00%)
+(41200000) -- Drop table for Stone Guardian
+    (-1) None (98.00%), Short Bow (2.00%)
+(41300000) -- Drop table for Scarecrow (Plow)
+    (-1) None (95.00%), Demon Great Machete (5.00%)
+(41301000) -- Drop table for Scarecrow (Shears)
+    (-1) None (82.00%), Bloodred Moss Clump (8.00%), Purple Moss Clump (8.00%), Blooming Purple Moss Clump (2.00%)
+(41500000) -- Drop table for Bloathead
+    (-1) None (99.50%), Bloated Head (0.50%)
+    (-2) None (94.00%), Large Titanite Shard (5.00%), Large Titanite Shard x2 (1.00%)
+(41600000) -- Drop table for Bloathead Sorcerer
+    (-1) None (98.50%), Bloated Sorcerer Head (1.00%), Oolacile Catalyst (0.50%)
+    (-2) None (94.00%), Green Titanite Shard (5.00%), Green Titanite Shard x2 (1.00%)
+(41700000) -- Drop table for Humanity Phantom (Large)
+    (-1) None (86.36%), Humanity (9.09%), Twin Humanities (4.55%)
+(41710000) -- Drop table for Humanity Phantom (Medium)
+    (-1) None (90.00%), Humanity (8.00%), Twin Humanities (2.00%)
+(41720000) -- Drop table for Humanity Phantom (Small)
+    (-1) None (94.44%), Humanity (4.44%), Twin Humanities (1.11%)
+(41800000) -- Drop table for Chained Prisoner
+    (-1) None (80.00%), Chain Helm (20.00%)
+    (-2) None (80.00%), Chain Armor (20.00%)
+    (-2) None (80.00%), Leather Gauntlets (20.00%)
+    (-2) None (80.00%), Chain Leggings (20.00%)
